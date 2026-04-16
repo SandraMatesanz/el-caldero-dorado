@@ -1,0 +1,101 @@
+<!-- Sección de login/registro con fondo ilustrado -->
+<section class="formulario-login-registro">
+  <!-- Fondo con imagen decorativa (dragones y estrellas) -->
+  <div class="fondo-login">
+
+    <!-- Botones para cambiar de vista -->
+    <div class="botones-toggle">
+      <button (click)="cambiarVista()" [class.activo]="mostrarLogin">Iniciar Sesión</button>
+      <button (click)="cambiarVista()" [class.activo]="!mostrarLogin">Registrarse</button>
+    </div>
+
+    <!-- FORMULARIO DE LOGIN -->
+    <form *ngIf="mostrarLogin" [formGroup]="formularioLogin" (ngSubmit)="enviarLogin()" class="formulario">
+      <h2>Iniciar Sesión</h2>
+
+      <label>Email:</label>
+      <input type="email" formControlName="email" />
+
+      <label>Contraseña:</label>
+      <div class="campo-contrasena">
+        <input
+          [type]="mostrarPasswordLogin ? 'text' : 'password'"
+          formControlName="password"
+          class="input-contrasena"
+        />
+        <img
+          src="/imagenes/icono-ojo-{{ mostrarPasswordLogin ? 'abierto' : 'cerrado' }}.jpg"
+          (click)="toggleMostrarPasswordLogin()"
+          class="icono-password"
+          alt="Mostrar/ocultar contraseña"
+        />
+      </div>
+
+      <button type="submit">Entrar</button>
+    </form>
+
+    <!-- FORMULARIO DE REGISTRO -->
+  <form *ngIf="!mostrarLogin" [formGroup]="formularioRegistro" (ngSubmit)="enviarRegistro()" class="formulario">
+    <h2>Registrarse</h2>
+
+    <label>Nombre:</label>
+    <input type="text" formControlName="nombre" />
+
+    <label>Email:</label>
+    <input type="email" formControlName="email" />
+
+    <label>Teléfono:</label>
+    <input type="tel" formControlName="telefono" />
+
+    <!-- Contraseña: único campo, sin repeticiones -->
+    <label>Contraseña:</label>
+    <div class="campo-contrasena">
+      <input
+        [type]="verContrasena ? 'text' : 'password'"
+        formControlName="password"
+        class="input-contrasena"
+      />
+      <img
+        src="/imagenes/icono-ojo-{{ verContrasena ? 'abierto' : 'cerrado' }}.jpg"
+        (click)="toggleMostrarPasswordRegistro()"
+        class="icono-password"
+        alt="Mostrar/ocultar contraseña"
+      />
+    </div>
+
+    <!-- Checkbox para activarse como administrador -->
+    <label class="label-admin-checkbox">
+      <input type="checkbox" formControlName="esAdmin" />
+      Registrarme como administrador
+    </label>
+
+    <!-- Campo de clave secreta: solo se muestra si está marcado como admin -->
+    <div *ngIf="formularioRegistro.get('esAdmin')?.value" class="campo-clave-admin">
+      <label>Clave secreta de administrador:</label>
+      <input type="text" formControlName="claveAdmin" />
+
+      <!-- Validación de la clave -->
+      <div *ngIf="formularioRegistro.get('claveAdmin')?.value === 'admincaldero2025'" class="mensaje-validacion-admin">
+        <img src="/imagenes/icono-check-admin.jpg" alt="Clave válida" class="icono-validacion-clave" />
+        <span class="texto-validacion-ok">Clave correcta. Ya puedes completar el registro.</span>
+      </div>
+
+      <div *ngIf="formularioRegistro.get('claveAdmin')?.value && formularioRegistro.get('claveAdmin')?.value !== 'admincaldero2025'" class="mensaje-validacion-admin">
+        <img src="/imagenes/icono-error-admin.jpg" alt="Clave incorrecta" class="icono-validacion-clave" />
+        <span class="texto-validacion-error">Clave incorrecta. Intenta de nuevo.</span>
+      </div>
+    </div>
+
+    <button type="submit">Crear cuenta</button>
+
+  </form>
+
+
+
+
+  <!-- Mensaje de estado debajo del formulario -->
+  <p *ngIf="mensaje" class="mensaje-estado" [ngClass]="{ 'error': esError, 'exito': !esError }">
+    {{ mensaje }}
+  </p>
+  </div>
+</section>

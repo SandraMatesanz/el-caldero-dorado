@@ -1,0 +1,45 @@
+<div class="carrito-container">
+  <h2>Tu carrito encantado</h2>
+
+  <!-- Si no hay libros, muestro un mensaje -->
+  <div *ngIf="libros.length === 0" class="carrito-vacio">
+    <p class="mensaje-vacio">No hay libros en el carrito por ahora... 🧙‍♀️</p>
+  </div>
+
+  <!-- Si hay libros, los muestro uno a uno -->
+  <div *ngIf="libros.length > 0" class="lista-libros">
+    <div *ngFor="let libro of libros" class="libro">
+      <!-- Muestro la imagen del libro con la ruta completa desde el backend -->
+      <img [src]="'http://localhost:3000' + libro.imagen" alt="{{ libro.titulo }}" />
+
+      <!-- Muestro todos los detalles importantes del libro -->
+      <div class="info-libro">
+        <h4>{{ libro.titulo }}</h4>
+        <p><strong>Autor/a:</strong> {{ libro.autor }}</p>
+        <p><strong>Categoría:</strong> {{ libro.categoria }}</p>
+        <p><strong>Precio:</strong> {{ libro.precio }} €</p>
+        <p><strong>Cantidad:</strong> {{ libro.cantidad || 1 }}</p>
+
+        <!-- Botones para aumentar o reducir la cantidad -->
+        <div class="botones-cantidad">
+          <!-- Botón para reducir un ejemplar -->
+          <button type="button" (click)="reducirCantidad(libro.id, $event)">−</button>
+
+          <!-- Botón para aumentar un ejemplar -->
+          <button type="button" (click)="aumentarCantidad(libro, $event)">+</button>
+        </div>
+      </div>
+
+      <!-- Botón para quitar este libro del carrito completamente -->
+      <button type="button" (click)="quitarLibro(libro.id, $event)">Quitar</button>
+    </div>
+
+    <!-- Muestro el total calculado -->
+    <div class="total">
+      <strong>Total:</strong> {{ total | number:'1.2-2' }} €
+    </div>
+
+    <!-- Botón para vaciar el carrito completo -->
+    <button type="button" (click)="vaciarCarrito()">Vaciar carrito</button>
+  </div>
+</div>

@@ -1,0 +1,142 @@
+/* Contenedor principal del carrito */
+.carrito-container {
+  background-color: #fdfaf3;
+  padding: 30px;
+  max-width: 900px;
+  margin: 40px auto;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Título de la sección */
+.carrito-container h2 {
+  font-family: 'Playwrite RO', cursive;
+  color: #5a2a0f;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Lista de libros */
+.lista-libros {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Cada libro del carrito */
+.libro {
+  display: flex;
+  align-items: flex-start;
+  background-color: #fff;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  gap: 20px;
+}
+
+/* Imagen del libro */
+.libro img {
+  width: 100px;
+  height: auto;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  object-fit: cover;
+}
+
+/* Info del libro (título, autor, categoría, precio...) */
+.info-libro {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-family: 'Delius', cursive;
+  color: #3a2c1a;
+}
+
+.info-libro h4 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #5a2a0f;
+}
+
+.info-libro p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+/* Botón general */
+button {
+  background-color: #8d6e63;
+  border: none;
+  padding: 8px 12px;
+  color: white;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: 'Delius Swash Caps', cursive;
+  font-size: 0.9rem;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #6e4f3b;
+}
+
+/* Total del carrito */
+.total {
+  text-align: right;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #5a2a0f;
+  margin-top: 20px;
+  font-family: 'Delius Swash Caps', cursive;
+}
+
+/* Estilo si el carrito está vacío */
+.carrito-vacio {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 150px;
+}
+
+/* Mensaje cuando el carrito está vacío */
+.mensaje-vacio {
+  font-family: 'Delius', cursive;
+  color: #5a2a0f;
+  font-size: 1.2rem;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Contenedor para los botones + y - */
+.botones-cantidad {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+/* Mensaje temporal que aparece al añadir al carrito */
+.mensaje-carrito {
+  margin-top: 12px;
+  background-color: #d4c1a5;
+  color: #3a2c1a;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-family: 'Delius', cursive;
+  font-size: 1rem;
+  text-align: center;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  animation: aparecer 0.3s ease-in-out;
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

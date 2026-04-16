@@ -1,0 +1,58 @@
+<div class="admin-contacto-container">
+  <!-- Título principal de la sección -->
+  <h2 class="titulo-admin">Mensajes de Contacto</h2>
+
+  <!-- Barra de búsqueda para filtrar los mensajes por nombre, email o tipo -->
+  <div class="busqueda">
+    <input
+      type="text"
+      placeholder="Buscar por nombre, email o tipo..."
+      [(ngModel)]="terminoBusqueda"
+      (input)="buscarMensajes()" /> <!-- Enlazo el input con la variable del componente -->
+  </div>
+
+  <!-- Contenedor que engloba la tabla y el mensaje vacío para que no cambie el espacio -->
+  <div class="zona-mensajes">
+    <!-- Mensaje que se muestra cuando no hay resultados de búsqueda -->
+    <div *ngIf="sinResultados" class="mensaje-vacio">
+      <p>No se encontraron mensajes que coincidan... 🧙‍♂️</p>
+    </div>
+
+    <!-- Tabla que muestra los mensajes si hay resultados disponibles -->
+    <table *ngIf="mensajes.length > 0" class="tabla-mensajes">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Nombre</th>
+          <th>Email</th>
+          <th>Tipo</th>
+          <th>Mensaje</th>
+          <th>Fecha</th>
+          <th>Acción</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Recorro solo los mensajes de la página actual -->
+        <tr *ngFor="let mensaje of mensajesPaginados">
+          <td>{{ mensaje.id }}</td>
+          <td>{{ mensaje.nombre }}</td>
+          <td>{{ mensaje.email }}</td>
+          <td>{{ mensaje.tipo }}</td>
+          <td>{{ mensaje.mensaje }}</td>
+          <td>{{ mensaje.fecha | date: 'short' }}</td> <!-- Formateo la fecha para que se vea corta -->
+          <td>
+            <!-- Botón que permite eliminar un mensaje específico -->
+            <button (click)="eliminarMensaje(mensaje.id)">Eliminar</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Contenedor de paginación fuera de la tabla para que siempre esté visible -->
+  <div class="paginacion" *ngIf="mensajes.length > mensajesPorPagina">
+    <button (click)="paginaAnterior()" [disabled]="paginaActual === 1">← Anterior</button>
+    <span>Página {{ paginaActual }} de {{ Math.ceil(mensajes.length / mensajesPorPagina) }}</span>
+    <button (click)="paginaSiguiente()" [disabled]="paginaActual === Math.ceil(mensajes.length / mensajesPorPagina)">Siguiente →</button>
+  </div>
+</div>

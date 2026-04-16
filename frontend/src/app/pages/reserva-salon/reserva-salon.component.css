@@ -1,0 +1,216 @@
+/* Fondo y disposición general */
+.contenedor-reserva {
+  background-image: url('/imagenes/fondo_antiguo_1.jpg');
+  background-size: 100% auto;
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-color: #fdfaf3;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 0 20px;
+  margin: 0;
+}
+
+/* Contenedor del formulario */
+.formulario-container {
+  background-color: rgba(255, 255, 255, 0.8);
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 900px;
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+/* Título del formulario */
+.titulo-formulario {
+  font-size: 2rem;
+  font-family: 'Playwrite RO', cursive;
+  text-align: center;
+  color: #5a2a0f;
+  margin-bottom: 20px;
+  grid-column: span 2;
+}
+
+/* Estructura de columnas del formulario */
+form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+/* Columnas internas */
+.form-col {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Etiquetas */
+label {
+  font-size: 1rem;
+  color: #5a2a0f;
+  font-family: 'Delius', cursive;
+  font-weight: bold;
+}
+
+/* Campos de entrada */
+input, select, textarea {
+  padding: 8px;
+  font-size: 1rem;
+  border: 2px solid #fcbf49;
+  border-radius: 5px;
+  font-family: 'LXGW WenKai Mono TC', serif;
+}
+
+/* Días completamente reservados (rojo) */
+.bs-datepicker-body table td span.dia-completo {
+  background-color: #d9534f !important;
+  color: white !important;
+  border-radius: 50% !important;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+
+
+/* Días con SOLO 1 reserva confirmada (naranja) */
+.bs-datepicker-body table td span.dia-parcial {
+  background-color: #f0ad4e !important;
+  color: white !important;
+  border-radius: 50% !important;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+/* Días libres (verde claro) */
+.bs-datepicker-body table td span.dia-libre {
+  background-color: #a2d5a2 !important;
+  color: white !important;
+  border-radius: 50% !important;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+/* Días con solicitudes pendientes (azul claro) */
+.bs-datepicker-body table td span.dia-pendiente {
+  background-color: #7ec8e3 !important;
+  color: white !important;
+  border-radius: 50% !important;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.color-circulo.libre { background-color: #a2d5a2; }
+.color-circulo.pendiente { background-color: #7ec8e3; }
+.color-circulo.parcial { background-color: #f0ad4e; }
+.color-circulo.completo { background-color: #d9534f; }
+
+
+/* Ajusta el tamaño base de las celdas del calendario */
+.bs-datepicker-body table td {
+  width: 40px;
+  height: 40px;
+  padding: 2px;
+}
+
+
+/* Leyenda de colores */
+.leyenda-colores {
+  grid-column: span 2;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+  padding: 10px 0;
+}
+
+/* Cada entrada de la leyenda */
+.leyenda-colores p {
+  margin: 0;
+  font-size: 1rem;
+  color: #5a2a0f;
+  font-family: 'Delius', cursive;
+  display: flex;
+  align-items: center;
+}
+
+/* Círculo de color */
+.color-circulo {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 8px;
+  flex-shrink: 0;
+}
+
+
+/* Botón de envío */
+button {
+  grid-column: span 2;
+  padding: 12px;
+  background-color: #8d6e63;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:disabled {
+  background-color: #d4c1a5;
+}
+
+button:hover {
+  background-color: #6e4f3b;
+}
+
+/* Mensaje de éxito en verde */
+.mensaje-exito {
+  font-weight: bold;
+  grid-column: span 2;
+  text-align: center;
+  font-size: 1rem;
+  color: #4a9e4a;
+  margin-top: 10px;
+}
+
+/* Mensaje de error en rojo */
+.mensaje-error {
+  font-weight: bold;
+  grid-column: span 2;
+  text-align: center;
+  font-size: 1rem;
+  color: #d9534f;
+  margin-top: 10px;
+}
+
+
+/* Mensaje de error relacionado con las horas (inicio/fin) */
+.mensaje-horas {
+  font-weight: bold;
+  text-align: center;
+  font-size: 1rem;
+  color: #d9534f; /* Rojo suave para errores */
+  margin-top: 5px;
+}

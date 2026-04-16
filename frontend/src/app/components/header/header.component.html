@@ -1,0 +1,63 @@
+<header class="encabezado">
+  <div class="zona-superior">
+    <a routerLink="/inicio" class="logo-enlace">
+      <img src="/imagenes/LOGO_2.jpg" alt="Logo El Caldero Dorado" class="logo-principal" />
+    </a>
+
+    <h1 class="titulo-principal">El Caldero Dorado</h1>
+
+    <div class="iconos-derecha">
+      <!-- Si el usuario está logueado, muestro su nombre y rol -->
+      <div *ngIf="nombreUsuario" class="info-usuario-header">
+        <span class="nombre-usuario">
+           {{ nombreUsuario }} ({{ rolUsuario }})
+        </span>
+
+        <!-- Iconos según el rol -->
+        <img *ngIf="rolUsuario === 'admin'" src="/imagenes/icono-baculo-admin.jpg" alt="Admin" class="icono-rol" />
+        <img *ngIf="rolUsuario === 'cliente'" src="/imagenes/icono-elfo-cliente.jpg" alt="Cliente" class="icono-rol" />
+
+        <!-- Botón de cerrar sesión con estilos diferenciados por rol -->
+        <button
+          (click)="cerrarSesion()"
+          [ngClass]="{
+            'boton-cerrar-sesion-cliente': rolUsuario === 'cliente',
+            'boton-cerrar-sesion-admin': rolUsuario === 'admin'
+          }">
+          🔓 Cerrar sesión
+        </button>
+      </div>
+
+      <!-- Si no hay usuario logueado, muestro el icono de acceso -->
+      <a *ngIf="!nombreUsuario" routerLink="/login">
+        <img src="/imagenes/icono-bruja-user.jpg" alt="Usuario" class="icono-usuario" />
+      </a>
+
+      <a routerLink="/carrito" class="contenedor-carrito">
+        <img src="/imagenes/icono-carrito-compra.png" alt="Carrito de compra" class="icono-carrito" />
+        <span *ngIf="cantidadCarrito > 0" class="contador-carrito">{{ cantidadCarrito }}</span>
+      </a>
+    </div>
+  </div>
+
+  <nav class="barra-navegacion" [ngClass]="rolUsuario === 'admin' ? 'admin' : 'cliente'">
+    <ul class="lista-enlaces">
+
+      <li><a routerLink="/inicio" routerLinkActive="activo">Inicio</a></li>
+
+      <!-- Si el usuario es admin, muestro "Gestionar Catálogo", si no, "Catálogo" -->
+      <li *ngIf="rolUsuario !== 'admin'"><a routerLink="/catalogo" routerLinkActive="activo">Catálogo</a></li> <!-- PREDETERMINADO/CLIENTE -->
+      <li *ngIf="rolUsuario === 'admin'"><a routerLink="/admin/catalogo" routerLinkActive="activo">Gestionar Catálogo</a></li> <!-- Si inicio como ADMIN -->
+
+
+      <!-- Si el usuario es admin, muestro "Gestionar Mensajes", si no, "Contacto" -->
+      <li *ngIf="rolUsuario !== 'admin'"><a routerLink="/contacto" routerLinkActive="activo">Contacto</a></li> <!-- PREDETERMINADO/CLIENTE -->
+      <li *ngIf="rolUsuario === 'admin'"><a routerLink="/admin/contacto" routerLinkActive="activo">Gestionar Mensajes</a></li> <!-- Si inicio como ADMIN -->
+
+      <!-- Si el usuario es admin, muestro "Gestionar Reservas", si no, "Reserva Salón" -->
+      <li *ngIf="rolUsuario !== 'admin'"><a routerLink="/reserva-salon" routerLinkActive="activo">Reserva Salón</a></li> <!-- PREDETERMINADO/CLIENTE -->
+      <li *ngIf="rolUsuario === 'admin'"><a routerLink="/admin/reservas" routerLinkActive="activo">Gestionar Reservas</a></li> <!-- Si inicio como ADMIN -->
+
+    </ul>
+  </nav>
+</header>

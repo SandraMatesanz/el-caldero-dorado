@@ -1,0 +1,1201 @@
+{
+    "libros": [
+      {
+        "ID": "",
+        "Titulo": "El Señor de los Anillos",
+        "Autor": "J.R.R. Tolkien",
+        "Categoria": "Fantasía Épica",
+        "Precio": "27.99 €",
+        "Sinopsis": "Una misión para destruir un anillo maligno lleva a un grupo diverso de héroes a través de tierras peligrosas, donde enfrentan oscuras fuerzas mientras luchan por salvar su mundo.",
+        "Imagen": "/imagenes/1.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Canción de Hielo y Fuego",
+        "Autor": "George R.R. Martin",
+        "Categoria": "Fantasía Épica",
+        "Precio": "18.09 €",
+        "Sinopsis": "En un reino donde las estaciones duran años, familias nobles compiten por el trono mientras una antigua amenaza resurge en el norte y dragones despiertan en el este.",
+        "Imagen": "/imagenes/2.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La Rueda del Tiempo",
+        "Autor": "Robert Jordan",
+        "Categoria": "Fantasía Épica",
+        "Precio": "22.05 €",
+        "Sinopsis": "Un joven campesino descubre que podría ser el elegido para enfrentar al Oscuro en una batalla que determinará el destino del mundo, en una saga donde el tiempo es cíclico.",
+        "Imagen": "/imagenes/3.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "El Nombre del Viento",
+        "Autor": "Patrick Rothfuss",
+        "Categoria": "Fantasía Épica",
+        "Precio": "18.83 €",
+        "Sinopsis": "La historia de Kvothe, un hombre de leyenda que relata su vida desde su infancia en una troupe de artistas hasta sus años en la Universidad, donde busca el conocimiento arcano.",
+        "Imagen": "/imagenes/4.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La Primera Ley",
+        "Autor": "Joe Abercrombie",
+        "Categoria": "Fantasía Épica",
+        "Precio": "21.4 €",
+        "Sinopsis": "Un torturado guerrero, un noble arrogante y un misterioso bárbaro se ven envueltos en las maquinaciones de un mago en un mundo donde la línea entre héroe y villano es difusa.",
+        "Imagen": "/imagenes/5.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Malaz: El Libro de los Caídos",
+        "Autor": "Steven Erikson",
+        "Categoria": "Fantasía Épica",
+        "Precio": "27.33 €",
+        "Sinopsis": "Una compleja saga que sigue a ejércitos, dioses y razas antiguas en un imperio donde la magia, la traición y las batallas épicas tejen un tapiz de destinos entrelazados.",
+        "Imagen": "/imagenes/6.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Crónicas de la Dragonlance",
+        "Autor": "Margaret Weis y Tracy Hickman",
+        "Categoria": "Fantasía Épica",
+        "Precio": "22.18 €",
+        "Sinopsis": "Un grupo de héroes diversos se une para encontrar reliquias sagradas y detener el avance de la Reina Oscura en un mundo donde los dioses han abandonado a los mortales.",
+        "Imagen": "/imagenes/7.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Palabras Radiantes",
+        "Autor": "Brandon Sanderson",
+        "Categoria": "Fantasía Épica",
+        "Precio": "17.46 €",
+        "Sinopsis": "En un mundo azotado por tormentas mágicas, personajes con destinos entrelazados descubren poderes antiguos mientras una guerra cósmica se avecina.",
+        "Imagen": "/imagenes/8.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "El Ciclo de la Puerta de la Muerte",
+        "Autor": "Margaret Weis y Tracy Hickman",
+        "Categoria": "Fantasía Épica",
+        "Precio": "10.71 €",
+        "Sinopsis": "Dos razas enfrentadas deben navegar por laberintos interdimensionales y descubrir secretos ancestrales en un universo fracturado por una guerra divina.",
+        "Imagen": "/imagenes/9.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Las Crónicas de Narnia",
+        "Autor": "C.S. Lewis",
+        "Categoria": "Fantasía Épica",
+        "Precio": "12.01 €",
+        "Sinopsis": "Niños comunes encuentran un portal a un mundo mágico donde animales hablan, la magia es real y deben ayudar a un león místico a liberar la tierra de la tiranía.",
+        "Imagen": "/imagenes/10.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "El Ciclo de Terramar",
+        "Autor": "Ursula K. Le Guin",
+        "Categoria": "Fantasía Épica",
+        "Precio": "29.28 €",
+        "Sinopsis": "Un joven con talento para la magia debe aprender a dominar sus poderes y enfrentar las consecuencias de romper el equilibrio natural entre luz y oscuridad.",
+        "Imagen": "/imagenes/11.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La Espada de Shannara",
+        "Autor": "Terry Brooks",
+        "Categoria": "Fantasía Épica",
+        "Precio": "18.93 €",
+        "Sinopsis": "Un joven medio-elfo emprende un viaje para encontrar una espada legendaria que es la única esperanza contra un señor oscuro que amenaza con sumir el mundo en la eterna noche.",
+        "Imagen": "/imagenes/12.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "El Prisma Negro",
+        "Autor": "Brent Weeks",
+        "Categoria": "Fantasía Épica",
+        "Precio": "16.28 €",
+        "Sinopsis": "Un huérfano descubre que posee un raro don mágico y es arrastrado a un mundo de intrigas políticas, guerras religiosas y secretos que podrían cambiar el equilibrio de poder.",
+        "Imagen": "/imagenes/13.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "El Último Deseo",
+        "Autor": "Andrzej Sapkowski",
+        "Categoria": "Fantasía Épica",
+        "Precio": "17.79 €",
+        "Sinopsis": "Geralt de Rivia, un cazador de monstruos, navega por un mundo donde los humanos a menudo son más peligrosos que las bestias, mientras enfrenta dilemas morales y destinos entrelazados.",
+        "Imagen": "/imagenes/14.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Juramentada",
+        "Autor": "Brandon Sanderson",
+        "Categoria": "Fantasía Épica",
+        "Precio": "15.95 €",
+        "Sinopsis": "La humanidad se enfrenta a una nueva Desolación con el regreso de los Portadores del Vacío, un enemigo tan grande en número como en sed de venganza.",
+        "Imagen": "/imagenes/15.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "El Héroe de las Eras",
+        "Autor": "Brandon Sanderson",
+        "Categoria": "Fantasía Épica",
+        "Precio": "16.77 €",
+        "Sinopsis": "El destino de un imperio y sus habitantes depende de un grupo de héroes que deben descifrar antiguos secretos y enfrentar un poder que amenaza con consumir todo.",
+        "Imagen": "/imagenes/16.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "El Imperio Final",
+        "Autor": "Brandon Sanderson",
+        "Categoria": "Fantasía Épica",
+        "Precio": "18.95 €",
+        "Sinopsis": "En un mundo donde el Lord Legislador gobierna con puño de hierro, un audaz grupo de rebeldes planea el mayor robo de la historia para liberar al pueblo de la opresión.",
+        "Imagen": "/imagenes/17.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "El Camino de los Reyes",
+        "Autor": "Brandon Sanderson",
+        "Categoria": "Fantasía Épica",
+        "Precio": "15.47 €",
+        "Sinopsis": "En un reino fracturado por la guerra, un soldado esclavo, un brillante estratega y una joven artista se ven arrastrados hacia un conflicto que podría cambiar el mundo.",
+        "Imagen": "/imagenes/18.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La Voz de las Espadas",
+        "Autor": "Joe Abercrombie",
+        "Categoria": "Fantasía Épica",
+        "Precio": "24.34 €",
+        "Sinopsis": "Un guerrero marcado por la tragedia busca redención en un mundo donde la violencia y la política chocan, mientras fuerzas mayores conspiran en las sombras.",
+        "Imagen": "/imagenes/19.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "El Ángel de la Noche",
+        "Autor": "Brent Weeks",
+        "Categoria": "Fantasía Épica",
+        "Precio": "11.57 €",
+        "Sinopsis": "Un huérfano se convierte en aprendiz de un asesino legendario, aprendiendo artes oscuras mientras intrigas mayores amenazan con desgarrar el reino.",
+        "Imagen": "/imagenes/20.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Conan el Bárbaro",
+        "Autor": "Robert E Howard",
+        "Categoria": "Fantasía Heroica",
+        "Precio": "27.37 €",
+        "Sinopsis": "Las brutales aventuras de Conan, un guerrero cimmerio que recorre un mundo salvaje lleno de magia oscura, monstruos y reinos decadentes, donde solo los más fuertes sobreviven.",
+        "Imagen": "/imagenes/21.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Elric de Melniboné",
+        "Autor": "Michael Moorcock",
+        "Categoria": "Fantasía Heroica",
+        "Precio": "29.37 €",
+        "Sinopsis": "Elric, un emperador albino y débil físicamente, depende de su espada maldita Stormbringer para sobrevivir en un mundo de caos y traiciones, mientras lucha contra su propio destino.",
+        "Imagen": "/imagenes/22.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Fafhrd y el Ratonero Gris",
+        "Autor": "Fritz Leiber",
+        "Categoria": "Fantasía Heroica",
+        "Precio": "22.82 €",
+        "Sinopsis": "Las aventuras de dos pícaros: Fafhrd, un bárbaro nórdico, y el Ratonero Gris, un ladino espadachín, en la ciudad de Lankhmar, donde el peligro y la intriga acechan en cada esquina.",
+        "Imagen": "/imagenes/23.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Las Aventuras de Hawkmoon",
+        "Autor": "Michael Moorcock",
+        "Categoria": "Fantasía Heroica",
+        "Precio": "13.55 €",
+        "Sinopsis": "El príncipe Dorian Hawkmoon desafía al siniestro Imperio Gran Bretón en un mundo postapocalíptico donde la tecnología y la magia se entrelazan.",
+        "Imagen": "/imagenes/24.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La Espada Rota",
+        "Autor": "Poul Anderson",
+        "Categoria": "Fantasía Heroica",
+        "Precio": "23.4 €",
+        "Sinopsis": "Un guerrero humano y un elfo maldito se alían para vengar sus pérdidas en una guerra entre dioses nórdicos y fuerzas sobrenaturales.",
+        "Imagen": "/imagenes/25.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La Saga de Geralt de Rivia",
+        "Autor": "Andrzej Sapkowski",
+        "Categoria": "Fantasía Heroica",
+        "Precio": "17.54 €",
+        "Sinopsis": "Geralt, un brujo mutante, caza monstruos en un mundo donde los humanos suelen ser más crueles que las bestias, mientras enfrenta su propio código moral.",
+        "Imagen": "/imagenes/26.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La Compañía Negra",
+        "Autor": "Glen Cook",
+        "Categoria": "Fantasía Heroica",
+        "Precio": "16.44 €",
+        "Sinopsis": "Una banda de mercenarios veteranos sirve a señores oscuros en guerras olvidadas, pero su lealtad y honor son puestos a prueba cuando descubren una antigua amenaza.",
+        "Imagen": "/imagenes/27.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "El Ciclo de Drenai",
+        "Autor": "David Gemmell",
+        "Categoria": "Fantasía Heroica",
+        "Precio": "21.39 €",
+        "Sinopsis": "Héroes solitarios como Druss el Leyenda defienden reinos contra invasiones imparable, donde el coraje y el sacrificio son armas tan poderosas como las espadas.",
+        "Imagen": "/imagenes/28.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La Espada de la Verdad",
+        "Autor": "Terry Goodkind",
+        "Categoria": "Fantasía Heroica",
+        "Precio": "17.23 €",
+        "Sinopsis": "Richard Cypher, un simple guardabosques, descubre que es el elegido para wielding la Espada de la Verdad y enfrentar a un tirano que domina con magia prohibida.",
+        "Imagen": "/imagenes/29.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "El Reino de los Dragones",
+        "Autor": "Richard A. Knaak",
+        "Categoria": "Fantasía Heroica",
+        "Precio": "27.37 €",
+        "Sinopsis": "Un caballero caído y un dragón rojo forman una alianza improbable para salvar su mundo de un ejército demoníaco en una batalla épica.",
+        "Imagen": "/imagenes/30.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La Canción de Albión",
+        "Autor": "Stephen R. Lawhead",
+        "Categoria": "Fantasía Heroica",
+        "Precio": "19.94 €",
+        "Sinopsis": "Un estudiante es transportado a un mundo paralelo basado en mitos celtas, donde debe cumplir una profecía como heredero de un reino perdido.",
+        "Imagen": "/imagenes/31.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "El Ciclo de la Torre Oscura",
+        "Autor": "Stephen King",
+        "Categoria": "Fantasía Heroica",
+        "Precio": "14.55 €",
+        "Sinopsis": "Roland Deschain, el último pistolero, persigue la enigmática Torre Oscura en un viaje a través de mundos alternativos donde la realidad se desmorona.",
+        "Imagen": "/imagenes/32.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "El Ciclo de la Espada de Fuego",
+        "Autor": "Javier Negrete",
+        "Categoria": "Fantasía Heroica",
+        "Precio": "16.45 €",
+        "Sinopsis": "En un mundo inspirado en la antigua Grecia, héroes y semidioses luchan por el control de una espada legendaria que podría cambiar el destino de la humanidad.",
+        "Imagen": "/imagenes/33.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "El Ciclo de la Sombra",
+        "Autor": "Orson Scott Card",
+        "Categoria": "Fantasía Heroica",
+        "Precio": "20.98 €",
+        "Sinopsis": "Un joven con el poder de manipular las sombras debe usarlo para proteger su reino de una invasión mientras enfrenta dilemas éticos profundos.",
+        "Imagen": "/imagenes/34.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "El Ciclo de la Sangre de Dragón",
+        "Autor": "Patricia Briggs",
+        "Categoria": "Fantasía Heroica",
+        "Precio": "25.66 €",
+        "Sinopsis": "Una guerrera con sangre de dragón oculta debe aceptar su legado para salvar a su pueblo de un antiguo enemigo que ha despertado.",
+        "Imagen": "/imagenes/35.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "El temor de un hombre sabio",
+        "Autor": "Patrick Rothfuss",
+        "Categoria": "Fantasía Heroica",
+        "Precio": "26.81 €",
+        "Sinopsis": "Kvothe, un prodigio en música y magia, relata su vida desde su infancia en una troupe ambulante hasta su búsqueda de venganza contra unos seres legendarios.",
+        "Imagen": "/imagenes/36.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La Compañía Negra",
+        "Autor": "Glen Cook",
+        "Categoria": "Fantasía Oscura",
+        "Precio": "17.93 €",
+        "Sinopsis": "Una banda de mercenarios envejecidos sirve a señores oscuros en guerras sin gloria, donde la lealtad y la moral se desvanecen en un mundo de traiciones y magia corrupta.",
+        "Imagen": "/imagenes/37.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "El Príncipe del Mal",
+        "Autor": "Mark Lawrence",
+        "Categoria": "Fantasía Oscura",
+        "Precio": "26.64 €",
+        "Sinopsis": "Jorg Ancrath, un príncipe traumatizado y despiadado, busca venganza en un mundo postapocalíptico donde la crueldad es moneda corriente y la redención no existe.",
+        "Imagen": "/imagenes/38.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "El Nombre del Viento",
+        "Autor": "Patrick Rothfuss",
+        "Categoria": "Fantasía Oscura",
+        "Precio": "16.77 €",
+        "Sinopsis": "Kvothe, un prodigio marcado por la tragedia, narra su ascenso de niño mendigo a leyenda, mientras secretos oscuros y fuerzas innombrables acechan su pasado.",
+        "Imagen": "/imagenes/39.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La Primera Ley",
+        "Autor": "Joe Abercrombie",
+        "Categoria": "Fantasía Oscura",
+        "Precio": "15.51 €",
+        "Sinopsis": "En un mundo donde no hay héroes, un torturado guerrero, un narcisista vanidoso y un bárbaro enloquecido son manipulados por un mago cuyos fines son tan oscuros como sus medios.",
+        "Imagen": "/imagenes/40.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "El Archivo de las Tormentas",
+        "Autor": "Brandon Sanderson",
+        "Categoria": "Fantasía Oscura",
+        "Precio": "22.82 €",
+        "Sinopsis": "En un mundo arrasado por tormentas mágicas, personajes fracturados cargan con culpas ancestrales mientras una guerra divina resurge entre sombras y secretos olvidados.",
+        "Imagen": "/imagenes/41.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "El Ángel de la Noche",
+        "Autor": "Brent Weeks",
+        "Categoria": "Fantasía Oscura",
+        "Precio": "21.07 €",
+        "Sinopsis": "Kylar Stern, un asesino entrenado en las calles más brutales, navega entre alianzas venenosas y magia prohibida en una ciudad donde la muerte es el único escape.",
+        "Imagen": "/imagenes/42.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "El Ciclo de la Puerta de la Muerte",
+        "Autor": "Margaret Weis y Tracy Hickman",
+        "Categoria": "Fantasía Oscura",
+        "Precio": "29.66 €",
+        "Sinopsis": "Tras la guerra de los dioses, razas malditas deambulan por un universo fracturado, donde la locura y la traición son el precio de sobrevivir en laberintos interdimensionales.",
+        "Imagen": "/imagenes/43.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La sombra del Hegemón ",
+        "Autor": "Orson Scott Card",
+        "Categoria": "Fantasía Oscura",
+        "Precio": "26.82 €",
+        "Sinopsis": "En la Tierra, a falta de un enemigo común, los países vuelven a empezar la lucha por el control de la tierra, los niños de la escuela de batalla se convierten en un recurso codiciado por todos.",
+        "Imagen": "/imagenes/44.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Berserk",
+        "Autor": "Kentaro Miura",
+        "Categoria": "Fantasía Oscura",
+        "Precio": "28.89 €",
+        "Sinopsis": "Nos cuenta la historia de Guts , un antihéroe mercenario que vaga por el mundo en solitario en búsqueda de Apóstoles , unos seres demoníacos que antaño fueron humanos pero que sacrificaron una parte importante de sus vidas para conseguir poderes que les permitieran alcanzar sus más oscuros deseos.",
+        "Imagen": "/imagenes/45.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La Torre Oscura",
+        "Autor": "Stephen King",
+        "Categoria": "Fantasía Oscura",
+        "Precio": "18.88 €",
+        "Sinopsis": "Roland Deschain, el último pistolero, atraviesa mundos decadentes obsesionado con alcanzar la Torre Oscura, mientras fuerzas cósmicas distorsionan la realidad a su paso.",
+        "Imagen": "/imagenes/46.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Weaveworld",
+        "Autor": "Clive Barker",
+        "Categoria": "Fantasía Oscura",
+        "Precio": "25.87 €",
+        "Sinopsis": "Narra la historia de Cal Mooney y una paloma mensajera que accidentalmente se adentran en un mundo mágico oculto bajo una alfombra.",
+        "Imagen": "/imagenes/47.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Un poco de odio",
+        "Autor": "Joe Abercrombie",
+        "Categoria": "Fantasía Oscura",
+        "Precio": "14.35 €",
+        "Sinopsis": "En las fronteras empapadas en sangre de Angland, Leo dan Brock lucha para ganar la fama en el campo de batalla y derrotar a los ejércitos de Stour Anochecer. Él espera la ayuda de la corona. Pero el hijo del rey Jezal, el irresponsable príncipe Orso, es un hombre que se especializa en decepcionar.",
+        "Imagen": "/imagenes/48.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La mejor venganza",
+        "Autor": "Joe Abercrombie",
+        "Categoria": "Fantasía Oscura",
+        "Precio": "15.12 €",
+        "Sinopsis": "La guerra puede ser un infierno, pero para Monza Murcatto, la Serpiente de Talins, a sueldo del duque Orso, también es una forma excelente de hacer dinero. Sus victorias la han hecho muy popular —quizá demasiado para el gusto de Orso. Traicionada y dada por muerta, la recompensa de Murcatto es un cuerpo desfigurado y una sed de venganza que no se detendrá ante nada.",
+        "Imagen": "/imagenes/49.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Máscara de sombras",
+        "Autor": "Linsey Miller",
+        "Categoria": "Fantasía Oscura",
+        "Precio": "13.62 €",
+        "Sinopsis": "Sallot Leon se ha criado entre ladrones y criminales, malvive con lo poco que consigue robar y su futuro no es nada prometedor. Pero todo cambia cuando cae en sus manos un anuncio que puede brindarle una vida mejor: la Reina busca un nuevo miembro para la Mano Izquierda, su colección personal de asesinos.",
+        "Imagen": "/imagenes/50.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "El torneo de las especies",
+        "Autor": "Lidia Ciprés",
+        "Categoria": "Fantasía Oscura",
+        "Precio": "28.08 €",
+        "Sinopsis": "Eyzar es un joven rebelde que se esconde en las montañas de las temibles garras del Imperio. Todo cambiará cuando, tras haber sido atacado su refugio, un extraño ser le encomiende una tarea aparentemente imposible. Poco sospecha del entramado oculto detrás y de todos los secretos desconocidos. La rueda del juego ya se ha puesto en marcha y será inútil intentar detenerla.",
+        "Imagen": "/imagenes/51.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Hawkmoon",
+        "Autor": "Michael Moorcock",
+        "Categoria": "Fantasía Oscura",
+        "Precio": "12.94 €",
+        "Sinopsis": "En una Europa distópica dominada por el Imperio Gran Bretón, Hawkmoon lleva una joya maldita incrustada en su cráneo mientras busca venganza contra un tirano tecnomágico.",
+        "Imagen": "/imagenes/52.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La sombra de los dioses",
+        "Autor": "John Gwynne",
+        "Categoria": "Fantasía Oscura",
+        "Precio": "15.12 €",
+        "Sinopsis": "Ha pasado un siglo desde que los dioses lucharon y se extinguieron. Ahora solo quedan sus huesos, que prometen un gran poder a aquellos lo suficientemente valientes como para buscarlos. Mientras los susurros de guerra resuenan en la tierra de Vigrið, el destino sigue los pasos de tres guerreros: una cazadora en una búsqueda peligrosa, una mujer noble que busca la fama en la batalla y un esclavo que busca venganza entre los mercenarios conocidos como los Hermanos de Sangre.",
+        "Imagen": "/imagenes/53.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Quicksilver",
+        "Autor": "Callie Hart",
+        "Categoria": "Fantasía Romántica",
+        "Precio": "16.45 €",
+        "Sinopsis": "Una joven con la habilidad de controlar el mercurio vive escondida en los bajos fondos hasta que un misterioso mercenario la arrastra a un mundo de conspiraciones ancestrales donde su poder es codiciado por fuerzas oscuras.",
+        "Imagen": "/imagenes/54.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Una corte de rosas y espinas",
+        "Autor": "Sarah J. Maas",
+        "Categoria": "Fantasía Romántica",
+        "Precio": "15.2 €",
+        "Sinopsis": "Cuando una cazadora humana es llevada a un reino feérico como castigo por matar a un lobo, descubre que su captor, un Alto Lord de apariencia monstruosa, esconde secretos que podrían salvar o destruir ambos mundos.",
+        "Imagen": "/imagenes/55.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La Academia 1. Ocaso",
+        "Autor": "Nerea Llanes",
+        "Categoria": "Fantasía Romántica",
+        "Precio": "20.82 €",
+        "Sinopsis": "En una elitista academia donde se entrenan los herederos de poderosos linajes mágicos, una becaria sin pasado conocido deberá demostrar su valía mientras resiste a la atracción prohibida hacia su estricto instructor.",
+        "Imagen": "/imagenes/56.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Las cenizas y el rey maldito",
+        "Autor": "Carissa Broadbent",
+        "Categoria": "Fantasía Romántica",
+        "Precio": "26.3 €",
+        "Sinopsis": "Una princesa ofrecida como tributo a un rey vampiro descubre que su captor está atrapado en una maldición milenaria, y que su sangre podría ser la clave para romperla... o condenarlos a ambos.",
+        "Imagen": "/imagenes/57.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Alas de sangre",
+        "Autor": "Rebecca Yarros",
+        "Categoria": "Fantasía Romántica",
+        "Precio": "20.32 €",
+        "Sinopsis": "En un mundo donde los dragones son armas de guerra, una joven frágil pero brillante es inesperadamente seleccionada para unirse al peligroso cuerpo de jinetes, desafiando todas las expectativas de su sociedad.",
+        "Imagen": "/imagenes/58.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Powerful",
+        "Autor": "Lauren Roberts",
+        "Categoria": "Fantasía Romántica",
+        "Precio": "21.1 €",
+        "Sinopsis": "En un reino donde el poder se mide por la capacidad de controlar los elementos, la mujer más poderosa de la historia se enfrenta a su némesis: el único hombre inmune a su magia.",
+        "Imagen": "/imagenes/59.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "De sangre y cenizas",
+        "Autor": "Jennifer L. Armentrout",
+        "Categoria": "Fantasía Romántica",
+        "Precio": "20.22 €",
+        "Sinopsis": "Como doncella elegida, Poppy ha vivido aislada y protegida toda su vida, hasta que la llegada de un guardián con ojos dorados la hace cuestionar todo lo que le han enseñado sobre su destino sagrado.",
+        "Imagen": "/imagenes/60.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Fearless",
+        "Autor": "Lauren Roberts",
+        "Categoria": "Fantasía Romántica",
+        "Precio": "15.42 €",
+        "Sinopsis": "Una cazadora de monstruos que ha perdido el miedo se alía con un misterioso extranjero para sobrevivir a un bosque encantado donde las pesadillas cobran vida y el precio del valor es el corazón.",
+        "Imagen": "/imagenes/61.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Rojo de sangre y ataduras",
+        "Autor": "Lisette Marshall",
+        "Categoria": "Fantasía Romántica",
+        "Precio": "23.98 €",
+        "Sinopsis": "Para salvar su reino, una princesa debe seducir al espía que ha venido a matarla, en un juego peligroso donde cada caricia podría ser un arma y cada confesión una trampa mortal.",
+        "Imagen": "/imagenes/62.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Alas de ónix",
+        "Autor": "Rebecca Yarros",
+        "Categoria": "Fantasía Romántica",
+        "Precio": "22.07 €",
+        "Sinopsis": "La guerra se cierne sobre el imperio mientras los jinetes de dragones se preparan para la batalla final, donde lealtades serán probadas y secretos enterrados durante años saldrán a la luz.",
+        "Imagen": "/imagenes/63.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La casa del mar más azul",
+        "Autor": "TJ Klune",
+        "Categoria": "Fantasía Romántica",
+        "Precio": "28.51 €",
+        "Sinopsis": "Un hombre hereda una mansión en una isla remota y descubre que está habitada por un excéntrico grupo de seres mágicos que afirman estar protegiendo algo... o a alguien... en el faro abandonado.",
+        "Imagen": "/imagenes/64.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Rey entre sombras",
+        "Autor": "Melissa Landers",
+        "Categoria": "Fantasía Romántica",
+        "Precio": "16.22 €",
+        "Sinopsis": "Kael se convierte en rey tras la inesperada muerte de su padre, pero su ascenso despierta sospechas en la corte. Algunos creen que hizo un pacto con fuerzas oscuras para obtener el trono. Mientras lucha por demostrar su valor como gobernante, debe enfrentarse a intrigas, traiciones y un antiguo secreto familiar que podría destruirlo todo.",
+        "Imagen": "/imagenes/65.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Powerless",
+        "Autor": "Lauren Roberts",
+        "Categoria": "Fantasía Romántica",
+        "Precio": "16.69 €",
+        "Sinopsis": "En un torneo donde los participantes compiten con sus dones mágicos, una joven sin poderes aparentes se infiltra para vengar a su familia, pero el príncipe que debería ser su enemigo parece saber más de ella de lo que debería.",
+        "Imagen": "/imagenes/66.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Un reino de promesas malditas",
+        "Autor": "Lexi Ryan",
+        "Categoria": "Fantasía Romántica",
+        "Precio": "27.15 €",
+        "Sinopsis": "Para salvar a su hermana, una joven acepta casarse con el rey de las hadas, un ser caprichoso que exige tres promesas imposibles a cambio de su ayuda... y cada una podría costarle su alma.",
+        "Imagen": "/imagenes/67.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La maldición del mar",
+        "Autor": "Shea Ernshaw",
+        "Categoria": "Fantasía Romántica",
+        "Precio": "16.92 €",
+        "Sinopsis": "En un pueblo costero donde desaparecen barcos enteros, una joven bruja encuentra a un náufrago con memoria perdida y un tatuaje que coincide exactamente con el dibujo en su diario... fechado cien años atrás.",
+        "Imagen": "/imagenes/68.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Una sombra en las brasas",
+        "Autor": "Jennifer L. Armentrout",
+        "Categoria": "Fantasía Romántica",
+        "Precio": "21.9 €",
+        "Sinopsis": "Sera, elegida como consorte del Primigenio de la Muerte para salvar su reino, oculta su verdadero propósito: asesinarlo antes de que la Podredumbre destruya todo. Pero cuando el dios que debería odiar muestra una humanidad inesperada, su lealtad y corazón entran en conflicto mortal.",
+        "Imagen": "/imagenes/69.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Reino de ladrones",
+        "Autor": "Leigh Bardugo",
+        "Categoria": "Fantasía Romántica",
+        "Precio": "25.64 €",
+        "Sinopsis": "Seis proscritos peligrosos se unen para llevar a cabo el robo imposible: infiltrarse en el palacio de hielo del Rey de los Demonios, donde cada uno esconde motivos ocultos y lealtades divididas.",
+        "Imagen": "/imagenes/70.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La bruja de la verdad",
+        "Autor": "Susan Dennard",
+        "Categoria": "Fantasía Romántica",
+        "Precio": "11.42 €",
+        "Sinopsis": "Una bruja que puede detectar mentiras es reclutada por un príncipe para encontrar a un asesino, pero en una corte llena de engaños, la verdad podría ser el arma más letal de todas.",
+        "Imagen": "/imagenes/71.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "El príncipe cruel",
+        "Autor": "Holly Black",
+        "Categoria": "Fantasía Romántica",
+        "Precio": "22.51 €",
+        "Sinopsis": "Una humana criada entre hadas debe aprender a sobrevivir en la traicionera Corte Feérica, donde el hijo menor del Gran Rey parece decidido a hacerle la vida imposible... cuando no está salvándola de peligros mortales.",
+        "Imagen": "/imagenes/72.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Dune",
+        "Autor": "Frank Herbert",
+        "Categoria": "Sci-Fi",
+        "Precio": "13.52 €",
+        "Sinopsis": "En un futuro interestelar donde el control de la especia melange significa poder, el joven Paul Atreides es arrojado a los peligrosos desiertos de Arrakis, donde descubrirá su destino como figura mesiánica entre los fremen.",
+        "Imagen": "/imagenes/73.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Neuromante",
+        "Autor": "William Gibson",
+        "Categoria": "Sci-Fi",
+        "Precio": "24.93 €",
+        "Sinopsis": "Case, un hacker caído en desgracia, recibe una última oportunidad para penetrar en el ciberespacio y robar un secreto de inteligencia artificial que podría redefinir la conciencia humana y digital.",
+        "Imagen": "/imagenes/74.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La máquina del tiempo",
+        "Autor": "Herbert George Wells",
+        "Categoria": "Sci-Fi",
+        "Precio": "23.37 €",
+        "Sinopsis": "Un científico viaja al futuro con su máquina del tiempo y descubre que la humanidad se ha dividido en dos especies: los Eloi, débiles y despreocupados, y los Morlocks, criaturas subterráneas y amenazantes. Al vivir esta realidad, reflexiona sobre el futuro de la civilización y las consecuencias del progreso humano.",
+        "Imagen": "/imagenes/75.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Hyperion",
+        "Autor": "Dan Simmons",
+        "Categoria": "Sci-Fi",
+        "Precio": "11.34 €",
+        "Sinopsis": "Siete peregrinos viajan al lejano mundo de Hyperion para encontrarse con el temible Alcaudón, cada uno llevando historias entrelazadas sobre amor, guerra, poesía y los misterios del tiempo en esta épica estructura inspirada en los Cuentos de Canterbury.",
+        "Imagen": "/imagenes/76.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Snow Crash",
+        "Autor": "Neal Stephenson",
+        "Categoria": "Sci-Fi",
+        "Precio": "19.33 €",
+        "Sinopsis": "En un futuro distópico donde el mundo virtual Metaverso rivaliza con la realidad, el repartidor-hacker Hiro Protagonist investiga un misterioso virus digital que afecta tanto a programas como a cerebros humanos.",
+        "Imagen": "/imagenes/77.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La Estrella de Pandora",
+        "Autor": "Peter F. Hamilton",
+        "Categoria": "Sci-Fi",
+        "Precio": "29.22 €",
+        "Sinopsis": "Cuando la humanidad descubre un misterioso sistema estelar encapsulado en una barrera impenetrable, la expedición para abrirlo desencadena una cadena de eventos que amenaza toda la civilización interestelar.",
+        "Imagen": "/imagenes/78.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Altered Carbon",
+        "Autor": "Richard K. Morgan",
+        "Categoria": "Sci-Fi",
+        "Precio": "17.46 €",
+        "Sinopsis": "En un futuro donde las conciencias pueden transferirse entre cuerpos, el ex-soldado Takeshi Kovacs es resucitado para resolver el aparente suicidio de un hombre inmensamente rico que clama haber sido asesinado.",
+        "Imagen": "/imagenes/79.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La Vieja Guardia",
+        "Autor": "John Scalzi",
+        "Categoria": "Sci-Fi",
+        "Precio": "16.28 €",
+        "Sinopsis": "En una galaxia donde la humanidad se ha expandido pero sigue siendo gobernada desde la Tierra, un grupo de veteranos de guerra es reclutado para una misión imposible que podría cambiar el equilibrio de poder.",
+        "Imagen": "/imagenes/80.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Justicia Auxiliar",
+        "Autor": "Ann Leckie",
+        "Categoria": "Sci-Fi",
+        "Precio": "16.86 €",
+        "Sinopsis": "La inteligencia artificial de una nave de guerra, atrapada en un cuerpo humano, busca venganza por la destrucción de su nave mientras navega por las complejidades de la identidad y la conciencia.",
+        "Imagen": "/imagenes/81.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Los Desposeídos",
+        "Autor": "Ursula K. Le Guin",
+        "Categoria": "Sci-Fi",
+        "Precio": "27.2 €",
+        "Sinopsis": "Shevek, un físico de un mundo anarquista, viaja a su planeta gemelo capitalista para compartir su teoría revolucionaria sobre el tiempo, en una meditación sobre sociedad, libertad y humanidad.",
+        "Imagen": "/imagenes/82.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Fundación",
+        "Autor": "Isaac Asimov",
+        "Categoria": "Sci-Fi",
+        "Precio": "29.43 €",
+        "Sinopsis": "El psicohistoriador Hari Seldon prevé el colapso del Imperio Galáctico y establece dos Fundaciones en extremos opuestos de la galaxia para preservar el conocimiento y reducir 30,000 años de oscuridad a solo mil.",
+        "Imagen": "/imagenes/83.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "2001: Una odisea espacial",
+        "Autor": "Arthur C. Clarke",
+        "Categoria": "Sci-Fi",
+        "Precio": "15.16 €",
+        "Sinopsis": "El descubrimiento de un misterioso monolito en la Luna lleva a una misión tripulada a Júpiter, donde la inteligencia artificial HAL 9000 y secretos sobre la evolución humana cambiarán todo para los astronautas.",
+        "Imagen": "/imagenes/84.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La Mano Izquierda de la Oscuridad",
+        "Autor": "Ursula K. Le Guin",
+        "Categoria": "Sci-Fi",
+        "Precio": "13.87 €",
+        "Sinopsis": "Un enviado humano al planeta Gethen, cuyos habitantes pueden cambiar de género, debe navegar por complejidades culturales y políticas mientras busca convencerlos de unirse a una federación galáctica.",
+        "Imagen": "/imagenes/85.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Cita con Rama",
+        "Autor": "Arthur C. Clarke",
+        "Categoria": "Sci-Fi",
+        "Precio": "18.42 €",
+        "Sinopsis": "Cuando un gigantesco objeto cilíndrico entra en el sistema solar, una expedición humana es enviada para explorar sus misterios, encontrando tecnología alienígena y enigmas que desafían la comprensión humana.",
+        "Imagen": "/imagenes/86.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "El Problema de los Tres Cuerpos",
+        "Autor": "Liu Cixin",
+        "Categoria": "Sci-Fi",
+        "Precio": "15.7 €",
+        "Sinopsis": "La decisión de un ingeniero chino en los años 60 desencadena una serie de eventos que atraen la atención de una civilización alienígena, poniendo en peligro a la humanidad entera.",
+        "Imagen": "/imagenes/87.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La Guerra Interminable",
+        "Autor": "Joe Haldeman",
+        "Categoria": "Sci-Fi",
+        "Precio": "19.72 €",
+        "Sinopsis": "William Mandella es reclutado para una guerra interestelar que se extiende a lo largo de siglos, donde el tiempo se distorsiona y la humanidad evoluciona de formas extrañas.",
+        "Imagen": "/imagenes/88.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La Paja en el Ojo de Dios",
+        "Autor": "Larry Niven y Jerry Pournelle",
+        "Categoria": "Sci-Fi",
+        "Precio": "13.22 €",
+        "Sinopsis": "Una expedición humana descubre una nave alienígena abandonada y contacta con una especie que ha evolucionado de forma cíclica y perturbadora.",
+        "Imagen": "/imagenes/89.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Crónicas Marcianas",
+        "Autor": "Ray Bradbury",
+        "Categoria": "Sci-Fi",
+        "Precio": "17.49 €",
+        "Sinopsis": "Una serie de relatos entrelazados exploran la colonización de Marte por la humanidad, desde los primeros encuentros hasta la adaptación y la transformación del planeta rojo.",
+        "Imagen": "/imagenes/90.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Solaris",
+        "Autor": "Stanisław Lem",
+        "Categoria": "Sci-Fi",
+        "Precio": "17.83 €",
+        "Sinopsis": "Un psicólogo viaja a una estación espacial que orbita el misterioso planeta Solaris, donde el océano viviente desafía la comprensión humana y los límites de la realidad.",
+        "Imagen": "/imagenes/91.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La Ciudad y las Estrellas",
+        "Autor": "Arthur C. Clarke",
+        "Categoria": "Sci-Fi",
+        "Precio": "20.32 €",
+        "Sinopsis": "En un futuro lejano, la humanidad reside en la última ciudad conocida, Diaspar, donde la vida es virtualmente inmortal y la tecnología es suprema. Sin embargo, un joven llamado Alvin comienza a cuestionar los límites de su mundo y busca explorar los misterios más allá de las murallas de la ciudad.",
+        "Imagen": "/imagenes/92.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Ciudad de Medialuna",
+        "Autor": "Sarah J. Maas",
+        "Categoria": "Fantasía Urbana",
+        "Precio": "21.67 €",
+        "Sinopsis": "Bryce Quinlan busca venganza en una ciudad donde humanos, hadas y criaturas sobrenaturales conviven, explorando un mundo de peligros, magia y secretos oscuros.",
+        "Imagen": "/imagenes/93.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Harry Potter y la Piedra Filosofal",
+        "Autor": "J. K. Rowling",
+        "Categoria": "Fantasía Urbana",
+        "Precio": "27.54 €",
+        "Sinopsis": "Harry Potter, un niño huérfano, descubre que es un mago y es enviado a Hogwarts, una escuela de magia, donde aprende sobre su pasado y lucha contra el malvado Lord Voldemort.",
+        "Imagen": "/imagenes/94.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Neverwhere",
+        "Autor": "Neil Gaiman",
+        "Categoria": "Fantasía Urbana",
+        "Precio": "20.89 €",
+        "Sinopsis": "Richard Mayhew, un hombre común, se encuentra con una joven misteriosa y es arrastrado a un Londres subterráneo lleno de seres mágicos y peligrosos.",
+        "Imagen": "/imagenes/95.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Dresden Files",
+        "Autor": "Jim Butcher",
+        "Categoria": "Fantasía Urbana",
+        "Precio": "26.84 €",
+        "Sinopsis": "Harry Dresden, el único mago detective en la guía telefónica de Chicago, resuelve casos sobrenaturales mientras se enfrenta a vampiros, hombres lobo y otros seres mágicos.",
+        "Imagen": "/imagenes/96.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Ríos de Londres",
+        "Autor": "Ben Aaronovitch",
+        "Categoria": "Fantasía Urbana",
+        "Precio": "11.04 €",
+        "Sinopsis": "Peter Grant, un policía novato, se une a una unidad especial que investiga crímenes mágicos en Londres, descubriendo un mundo oculto de dioses fluviales y criaturas sobrenaturales.",
+        "Imagen": "/imagenes/97.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "American Gods",
+        "Autor": "Neil Gaiman",
+        "Categoria": "Fantasía Urbana",
+        "Precio": "16.45 €",
+        "Sinopsis": "Shadow Moon, un exconvicto, se ve envuelto en una guerra entre los antiguos dioses mitológicos y los nuevos dioses de la tecnología y los medios de comunicación en los Estados Unidos.",
+        "Imagen": "/imagenes/98.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La Canción Secreta del Mundo",
+        "Autor": "José Antonio Cotrina",
+        "Categoria": "Fantasía Urbana",
+        "Precio": "25.12 €",
+        "Sinopsis": "En un Madrid donde la magia y los seres sobrenaturales se ocultan a simple vista, un grupo de jóvenes descubre un secreto que podría cambiar el destino del mundo.",
+        "Imagen": "/imagenes/99.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Los Magos",
+        "Autor": "Lev Grossman",
+        "Categoria": "Fantasía Urbana",
+        "Precio": "28.7 €",
+        "Sinopsis": "Quentin Coldwater, un joven brillante pero desilusionado, descubre que la magia es real y es admitido en una universidad secreta para magos, donde aprende que la magia no es como en los cuentos de hadas.",
+        "Imagen": "/imagenes/100.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Cazadores de Sombras",
+        "Autor": "Cassandra Clare",
+        "Categoria": "Fantasía Urbana",
+        "Precio": "13.49 €",
+        "Sinopsis": "Clary Fray descubre que es una Cazadora de Sombras, una humana nacida con sangre de ángel que caza demonios, y se ve envuelta en un mundo de magia, criaturas oscuras y secretos familiares.",
+        "Imagen": "/imagenes/101.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Arena roja",
+        "Autor": "Gema Bonnín",
+        "Categoria": "Fantasía Urbana",
+        "Precio": "15.12 €",
+        "Sinopsis": "En un futuro donde la Tierra domina Marte, Faith, una joven criada para obedecer, es vendida como esclava y enviada a un coliseo marciano donde los gladiadores luchan por su vida. Allí, descubrirá su fuerza, su rabia y su deseo de libertad, enfrentándose a un sistema cruel.",
+        "Imagen": "/imagenes/102.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "El Último Unicornio",
+        "Autor": "Peter S. Beagle",
+        "Categoria": "Fantasía Urbana",
+        "Precio": "19.38 €",
+        "Sinopsis": "Un unicornio solitario emprende un viaje para encontrar a los demás de su especie, que han desaparecido misteriosamente, y descubre un mundo lleno de magia, peligros y personajes inolvidables.",
+        "Imagen": "/imagenes/103.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "El libro de las Puertas",
+        "Autor": "Gareth Hanrahan",
+        "Categoria": "Fantasía Urbana",
+        "Precio": "17.38 €",
+        "Sinopsis": "En una ciudad donde las puertas conducen a mundos infinitos, un detective privado llamado Cal Moore investiga un asesinato que lo lleva a un laberinto de secretos y peligros.",
+        "Imagen": "/imagenes/104.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "El Océano al Final del Camino",
+        "Autor": "Neil Gaiman",
+        "Categoria": "Fantasía Urbana",
+        "Precio": "11.23 €",
+        "Sinopsis": "Un hombre regresa a su ciudad natal y recuerda un verano de su infancia, cuando conoció a tres mujeres misteriosas que vivían en una granja al final del camino y que lo protegieron de una fuerza oscura.",
+        "Imagen": "/imagenes/105.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La Biblioteca de los Muertos",
+        "Autor": "Glenn Cooper",
+        "Categoria": "Fantasía Urbana",
+        "Precio": "17.71 €",
+        "Sinopsis": "En una excavación arqueológica en Inglaterra, se descubre una biblioteca subterránea que contiene libros escritos por personas que predicen el futuro, incluyendo el día de su propia muerte.",
+        "Imagen": "/imagenes/106.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "El Libro de las Sombras Contadas",
+        "Autor": "Deborah Harkness",
+        "Categoria": "Fantasía Urbana",
+        "Precio": "17.98 €",
+        "Sinopsis": "Diana Bishop, una historiadora y bruja renuente, descubre un manuscrito mágico en la Biblioteca Bodleiana de Oxford y se ve envuelta en un mundo de vampiros, demonios y secretos antiguos.",
+        "Imagen": "/imagenes/107.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La Sombra del Viento",
+        "Autor": "Carlos Ruiz Zafón",
+        "Categoria": "Fantasía Urbana",
+        "Precio": "20.2 €",
+        "Sinopsis": "En la Barcelona de la posguerra, Daniel Sempere encuentra un libro misterioso llamado 'La Sombra del Viento' y se embarca en una búsqueda para descubrir la verdad sobre su autor, Julián Carax.",
+        "Imagen": "/imagenes/108.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "El Juego de Gerald",
+        "Autor": "Stephen King",
+        "Categoria": "Fantasía Urbana",
+        "Precio": "10.8 €",
+        "Sinopsis": "Durante un juego sexual, Jessie Burlingame queda esposada a la cama tras la muerte repentina de su marido y debe luchar contra sus miedos y alucinaciones mientras intenta sobrevivir.",
+        "Imagen": "/imagenes/109.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La nación de las bestias",
+        "Autor": "Mariana Palova",
+        "Categoria": "Fantasía Urbana",
+        "Precio": "11.66 €",
+        "Sinopsis": "Salvador Hoffman, un detective frío y solitario de Nueva Orleans, se enfrenta a un caso ligado al vudú que pondrá a prueba sus creencias y emociones. En medio de rituales oscuros y magia antigua, descubrirá que el amor puede doler más que la soledad.",
+        "Imagen": "/imagenes/110.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "El Ángel Caído",
+        "Autor": "Nalini Singh",
+        "Categoria": "Fantasía Urbana",
+        "Precio": "14.26 €",
+        "Sinopsis": "Elena Deveraux, una cazadora de vampiros, se ve envuelta en una guerra entre arcángeles cuando es contratada por Raphael, el poderoso arcángel de Nueva York, para encontrar a un ángel caído.",
+        "Imagen": "/imagenes/111.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La Novena Casa",
+        "Autor": "Leigh Bardugo",
+        "Categoria": "Fantasía Urbana",
+        "Precio": "17.4 €",
+        "Sinopsis": "Alex Stern, una joven con la capacidad de ver fantasmas, es reclutada por la prestigiosa universidad de Yale para investigar las actividades secretas de las ocho sociedades ocultas de la universidad.",
+        "Imagen": "/imagenes/112.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La Chica que Soñaba con una Cerilla",
+        "Autor": "Stieg Larsson",
+        "Categoria": "Fantasía Urbana",
+        "Precio": "13.18 €",
+        "Sinopsis": "Lisbeth Salander, una hacker antisocial con un pasado traumático, se ve envuelta en una conspiración que la lleva a enfrentarse a sus enemigos y a descubrir secretos oscuros sobre su familia.",
+        "Imagen": "/imagenes/113.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "El foso de los olvidados",
+        "Autor": "Antonio Runa",
+        "Categoria": "Fantasía Histórica",
+        "Precio": "20.53 €",
+        "Sinopsis": "En la España del siglo XIII, un grupo de caballeros templarios descubre un secreto que podría cambiar el curso de la historia, mientras luchan contra fuerzas oscuras y conspiraciones.",
+        "Imagen": "/imagenes/114.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La guerra de la amapola",
+        "Autor": "R.F. Kuang",
+        "Categoria": "Fantasía Histórica",
+        "Precio": "26.8 €",
+        "Sinopsis": "En una China antigua devastada por la guerra, Rin, una huérfana, descubre que tiene poderes mágicos y es reclutada para luchar contra una invasión extranjera.",
+        "Imagen": "/imagenes/115.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Jonathan Strange y el señor Norrell",
+        "Autor": "Susanna Clarke",
+        "Categoria": "Fantasía Histórica",
+        "Precio": "10.14 €",
+        "Sinopsis": "En la Inglaterra del siglo XIX, dos magos, el reservado señor Norrell y el carismático Jonathan Strange, intentan revivir la magia y se ven envueltos en intrigas políticas y conflictos sobrenaturales.",
+        "Imagen": "/imagenes/116.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La historia de Clarice: División OpenMind",
+        "Autor": "Gemma Herrero Virto",
+        "Categoria": "Fantasía Histórica",
+        "Precio": "10.25 €",
+        "Sinopsis": "En la Segunda Guerra Mundial, un grupo de personas con habilidades psíquicas extraordinarias es reclutado para luchar contra la Ahnenerbe, una organización ocultista nazi.",
+        "Imagen": "/imagenes/117.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Olvidado Rey Gudú",
+        "Autor": "Ana María Matute",
+        "Categoria": "Fantasía Histórica",
+        "Precio": "13.55 €",
+        "Sinopsis": "En un reino medieval lleno de magia y leyendas, Gudú, un rey olvidado por la historia, lucha por recuperar su trono y su identidad.",
+        "Imagen": "/imagenes/118.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La saga de los longevos",
+        "Autor": "Eva García Sáenz de Urturi",
+        "Categoria": "Fantasía Histórica",
+        "Precio": "29.27 €",
+        "Sinopsis": "En una tierra donde la inmortalidad es posible, una comunidad de longevos vive oculta en un valle remoto, pero su secreto se ve amenazado por un misterioso asesinato.",
+        "Imagen": "/imagenes/119.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La princesa prometida",
+        "Autor": "William Goldman",
+        "Categoria": "Fantasía Histórica",
+        "Precio": "17.31 €",
+        "Sinopsis": "Una historia de amor, aventuras y venganza en un reino medieval ficticio, donde la princesa Buttercup es secuestrada y el valiente Westley debe rescatarla.",
+        "Imagen": "/imagenes/120.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Tambores de otoño",
+        "Autor": "Diana Gabaldon",
+        "Categoria": "Fantasía Histórica",
+        "Precio": "11.73 €",
+        "Sinopsis": "Claire y Jamie Fraser viajan a la América colonial del siglo XVIII, donde deben construir una nueva vida y enfrentarse a los peligros de la frontera.",
+        "Imagen": "/imagenes/121.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Viajera",
+        "Autor": "Diana Gabaldon",
+        "Categoria": "Fantasía Histórica",
+        "Precio": "16.72 €",
+        "Sinopsis": "Claire Randall, una enfermera de la Segunda Guerra Mundial, viaja en el tiempo a la Escocia del siglo XVIII, donde conoce a Jamie Fraser y se ve envuelta en las intrigas políticas y los conflictos de la época.",
+        "Imagen": "/imagenes/122.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Ring Shout: Nuestro cántico",
+        "Autor": "Djèlí Clark",
+        "Categoria": "Fantasía Histórica",
+        "Precio": "21.51 €",
+        "Sinopsis": "En la América de los años 20, Maryse Boudreaux y sus compañeras cazan criaturas sobrenaturales llamadas Ku Kluxes, que son manifestaciones del odio racial.",
+        "Imagen": "/imagenes/123.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "El guerrero a la sombra del cerezo",
+        "Autor": "David B. Gil",
+        "Categoria": "Fantasía Histórica",
+        "Precio": "18.9 €",
+        "Sinopsis": "En el Japón feudal, Musashi Miyamoto, un samurái legendario, se enfrenta a enemigos poderosos y busca la iluminación a través de la espada.",
+        "Imagen": "/imagenes/124.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Narrenturm",
+        "Autor": "Andrzej Sapkowski",
+        "Categoria": "Fantasía Histórica",
+        "Precio": "10.11 €",
+        "Sinopsis": "En la Europa del siglo XV, Reynevan, un joven médico, se ve envuelto en una serie de intrigas políticas y religiosas mientras busca a su amada.",
+        "Imagen": "/imagenes/125.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "El descubrimiento de las brujas",
+        "Autor": "Deborah Harkness",
+        "Categoria": "Fantasía Histórica",
+        "Precio": "25.09 €",
+        "Sinopsis": "Diana Bishop, una historiadora y bruja renuente, descubre un manuscrito mágico en la Biblioteca Bodleiana de Oxford y se ve envuelta en un mundo de vampiros, demonios y secretos antiguos.",
+        "Imagen": "/imagenes/126.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Viento y ceniza",
+        "Autor": "Diana Gabaldon",
+        "Categoria": "Fantasía Histórica",
+        "Precio": "27.54 €",
+        "Sinopsis": "Claire y Jamie Fraser continúan su viaje por la América colonial, enfrentándose a nuevos desafíos y peligros mientras la Revolución Americana se acerca.",
+        "Imagen": "/imagenes/127.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Crónicas del señor de la guerra",
+        "Autor": "Bernard Cornwell",
+        "Categoria": "Fantasía Histórica",
+        "Precio": "10.74 €",
+        "Sinopsis": "En la Inglaterra del siglo V, Uhtred de Bebbanburg, un sajón criado por vikingos, lucha por recuperar su tierra natal y forjar su propio destino.",
+        "Imagen": "/imagenes/128.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La vida invisible de Addie LaRue",
+        "Autor": "V.E. Schwab",
+        "Categoria": "Fantasía Histórica",
+        "Precio": "14.06 €",
+        "Sinopsis": "Addie LaRue, una joven francesa, hace un pacto con el diablo para vivir para siempre, pero es maldecida a ser olvidada por todos los que conoce.",
+        "Imagen": "/imagenes/129.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Las hijas del agua",
+        "Autor": "Sandra Barneda",
+        "Categoria": "Fantasía Histórica",
+        "Precio": "27.47 €",
+        "Sinopsis": "En la Barcelona del siglo XIV, una mujer llamada Alda se ve envuelta en una conspiración que amenaza la ciudad, mientras lucha por proteger a su familia y su secreto.",
+        "Imagen": "/imagenes/130.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "Los gondoleros silenciosos",
+        "Autor": "William Goldman",
+        "Categoria": "Fantasía Histórica",
+        "Precio": "24.2 €",
+        "Sinopsis": "Una historia de amor y aventuras en la Venecia del siglo XVIII, donde un joven gondolero se enamora de una noble y se ve envuelto en una serie de intrigas.",
+        "Imagen": "/imagenes/131.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La república de otoño",
+        "Autor": "Brian McClellan",
+        "Categoria": "Fantasía Histórica",
+        "Precio": "29.48 €",
+        "Sinopsis": "En un mundo donde la magia se basa en la pólvora, un grupo de soldados y magos lucha por mantener la paz en una república al borde de la guerra civil.",
+        "Imagen": "/imagenes/132.jpg"
+      },
+      {
+        "ID": "",
+        "Titulo": "La canción de Aquiles",
+        "Autor": "Madeline Miller",
+        "Categoria": "Fantasía Histórica",
+        "Precio": "26.65 €",
+        "Sinopsis": "Una reinterpretación de la Ilíada desde el punto de vista de Patroclo, el compañero de Aquiles, explorando su relación y los eventos de la Guerra de Troya.",
+        "Imagen": "/imagenes/133.jpg"
+      }
+    ]
+  }

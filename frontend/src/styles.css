@@ -1,0 +1,43 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #faf4e8;
+  user-select: none;
+}
+
+app-root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin-bottom: 40px;
+}
+
+router-outlet {
+  flex: 1;
+}
+
+.bs-datepicker-body table td span.dia-libre {
+  background-color: #a2d5a2 !important;
+  color: white !important;
+  border-radius: 50% !important;
+}
+.bs-datepicker-body table td span.dia-pendiente {
+  background-color: #7ec8e3 !important;
+  color: white !important;
+  border-radius: 50% !important;
+}
+.bs-datepicker-body table td span.dia-parcial {
+  background-color: #f0ad4e !important;
+  color: white !important;
+  border-radius: 50% !important;
+}
+.bs-datepicker-body table td span.dia-completo {
+  background-color: #d9534f !important;
+  color: white !important;
+  border-radius: 50% !important;
+}
+
+/* body {
+  overflow-y: hidden;
+} */

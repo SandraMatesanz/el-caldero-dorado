@@ -1,0 +1,227 @@
+/* Fondo decorado como en contacto */
+.formulario-login-registro {
+  background-color: #faf4e8;
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  padding: 30px 0 0;
+  margin-bottom: 40px;
+}
+
+/* Imagen de fondo con ilustración */
+.fondo-login {
+  background-image: url('/imagenes/fondo_login_dragones_5.png');
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-position: top center;
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  padding: 120px 50px 60px;
+  box-sizing: border-box;
+  border-radius: 30px;
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 0;
+}
+
+/* Botones de cambiar vista login/registro */
+.botones-toggle {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 2rem;
+}
+
+.botones-toggle button {
+  background-color: #d4c1a5;
+  border: 2px solid #d8a707cc;
+  padding: 0.7rem 1.5rem;
+  border-radius: 999px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Delius Swash Caps', cursive;
+  color: #2b1a10;
+}
+
+.botones-toggle button.activo {
+  background-color: #8d6e63;
+  color: white;
+}
+
+/* Formularios */
+.formulario {
+  display: flex;
+  flex-direction: column;
+}
+.formulario h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+  font-family: 'Playwrite RO', cursive;
+  font-size: 1.8rem;
+  color: #d8a707ea;
+}
+.formulario label {
+  margin-top: 1rem;
+  font-weight: bold;
+  color: #d8a707cc;
+  font-family: 'Delius', cursive;
+}
+.formulario input {
+  padding: 10px 14px;
+  margin-top: 0.3rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-family: 'LXGW WenKai Mono TC', serif;
+  background-color: rgba(255, 255, 255, 0.95);
+  color: #000;
+}
+
+/* Botón */
+.formulario button[type="submit"] {
+  margin-top: 1.5rem;
+  background-color: #4a2e1e;
+  color: white;
+  border: none;
+  padding: 0.8rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-family: 'Delius Swash Caps', cursive;
+}
+.formulario button[type="submit"]:hover {
+  background-color: #3d2f25;
+}
+
+/* Mensaje de feedback */
+.mensaje-estado {
+  margin-top: 20px;
+  padding: 12px 20px;
+  font-size: 1rem;
+  font-weight: bold;
+  font-family: 'Delius', cursive;
+  text-align: center;
+  border-radius: 16px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+  background-color: #fde4e4;
+  color: #a33333;
+}
+
+.mensaje-estado.error {
+  background-color: #fde4e4;
+  color: #a33333;
+}
+
+.mensaje-estado.exito {
+  background-color: #e2ffdc;
+  color: #6e8d00;
+}
+
+.label-admin-checkbox {
+  margin-top: 1rem;
+  font-family: 'Delius', cursive;
+  color: #d8a707cc;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Contenedor para clave admin */
+.campo-clave-admin {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 1rem;
+}
+
+/* Input de la clave mágica */
+input[type="text"][formcontrolname="claveAdmin"] {
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-family: 'LXGW WenKai Mono TC', serif;
+  background-color: rgba(255, 255, 255, 0.95);
+  color: #000;
+  width: 100%;
+  max-width: 280px;
+  margin-top: 0.3rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: border-color 0.3s ease;
+}
+
+.icono-validacion-clave {
+  margin-top: 8px;
+  height: 28px;
+  width: auto;
+  animation: aparecer 0.4s ease-in-out;
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.mensaje-validacion-admin {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.texto-validacion-ok {
+  color: #d8a707cc;
+  font-family: 'Delius', cursive;
+  font-size: 0.9rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-top: 8px;
+}
+
+.texto-validacion-error {
+  color: #b9561c;
+  font-family: 'Delius', cursive;
+  font-size: 0.92rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-top: 8px;
+}
+
+.campo-contrasena {
+  position: relative;
+  width: 100%;
+}
+
+.input-contrasena {
+  width: 100%;
+  padding: 10px 14px;
+  padding-right: 35px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-family: 'LXGW WenKai Mono TC', serif;
+  background-color: rgba(255, 255, 255, 0.95);
+  color: #000;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+.icono-password {
+  position: absolute;
+  top: 50%;
+  right: 14px;
+  transform: translateY(-50%);
+  cursor: pointer;
+  width: 18px;
+  height: auto;
+}
+
+.icono-password:hover {
+  opacity: 1;
+}
+
+

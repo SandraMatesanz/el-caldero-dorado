@@ -1,0 +1,140 @@
+/* Contenedor principal de la sección */
+.admin-contacto-container {
+  background-color: #fdfaf3;
+  padding: 10px 30px 30px 30px; /* top right bottom left */
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  max-width: 1200px;
+  min-height: 700px; /* <--- Añado altura mínima para que la paginación se mantenga estable */
+  margin: 40px auto;
+  font-family: 'Delius', cursive;
+
+  /* Añado estructura interna para distribuir contenido y paginación */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Título de la sección */
+.titulo-admin {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #5a2a0f;
+  font-family: 'Delius Swash Caps', cursive;
+  margin-top: 10px;     /* <--- Reduzco el espacio superior */
+  margin-bottom: 30px;
+}
+
+/* Buscador */
+.busqueda {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.busqueda input {
+  padding: 10px 15px;
+  width: 100%;
+  max-width: 400px;
+  font-size: 1rem;
+  border: 2px solid #fcbf49;
+  border-radius: 8px;
+  background-color: #fff8e6;
+  font-family: 'LXGW WenKai Mono TC', serif;
+}
+
+/* Contenedor para que el espacio no varíe si hay mensaje o tabla */
+.zona-mensajes {
+  flex-grow: 1; /* <--- Ocupa todo el espacio disponible antes de la paginación */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Tabla de mensajes */
+.tabla-mensajes {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fffef8;
+  font-size: 1rem;
+}
+
+.tabla-mensajes th,
+.tabla-mensajes td {
+  border: 1px solid #d4c1a5;
+  padding: 10px;
+  text-align: left;
+}
+
+.tabla-mensajes th {
+  background-color: #f1e3c2;
+  color: #5a2a0f;
+  font-weight: bold;
+}
+
+.tabla-mensajes tr:nth-child(even) {
+  background-color: #f9f3e8;
+}
+
+/* Botón de eliminar */
+button {
+  background-color: #8d6e63;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: 'Delius', cursive;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #6e4f3b;
+}
+
+/* Mensaje si no hay resultados */
+.mensaje-vacio {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #8d6e63;
+  font-style: italic;
+  margin-top: 40px;
+  min-height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+/* --- Paginación --- */
+.paginacion {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  gap: 15px;
+  font-family: 'Delius', cursive;
+  font-size: 1rem;
+  color: #5a2a0f;
+}
+
+.paginacion button {
+  background-color: #8d6e63;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: 'Delius', cursive;
+  transition: background-color 0.3s;
+}
+
+.paginacion button:hover:not(:disabled) {
+  background-color: #6e4f3b;
+}
+
+.paginacion button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}

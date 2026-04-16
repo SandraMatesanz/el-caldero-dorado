@@ -1,0 +1,79 @@
+<section class="catalogo">
+
+  <!-- Creo una cabecera visual donde el título se mantiene centrado
+       y el buscador + botón se alinean a la izquierda -->
+  <div class="encabezado-catalogo">
+
+    <!-- Columna izquierda: buscador mágico y botón para volver (si hay categoría seleccionada) -->
+    <div class="columna-izquierda">
+      <!-- Buscador: permite buscar por título o autor (ya sea dentro o fuera de la categoría) -->
+      <input
+        type="text"
+        class="buscador-magico"
+        [(ngModel)]="terminoBusqueda"
+        (input)="buscarLibros()"
+        placeholder="🔍 Buscar por título o autor..."
+      />
+
+      <!-- Botón para volver al listado de burbujas. Solo aparece si hay una categoría seleccionada -->
+      <button
+        *ngIf="categoriaSeleccionada"
+        (click)="limpiarCategoria()"
+        class="boton-volver"
+      >
+        &larr; Volver a categorías
+      </button>
+    </div>
+
+    <!-- Título principal del catálogo siempre centrado -->
+    <h2 class="titulo-catalogo">
+      Catálogo de Libros
+      <!-- Si hay una categoría seleccionada, la muestro con una rayita -->
+      <span *ngIf="categoriaSeleccionada" class="nombre-categoria">| {{ categoriaSeleccionada }}</span>
+    </h2>
+  </div>
+
+  <!-- Si NO hay categoría seleccionada, muestro burbujas y libros filtrados solo por búsqueda -->
+  <div *ngIf="!categoriaSeleccionada">
+    <!-- Muestro las burbujas con cada categoría disponible -->
+    <div class="categorias">
+      <div
+        *ngFor="let categoria of categorias"
+        class="burbuja-categoria"
+        [class.activa]="categoriaSeleccionada === categoria"
+        (click)="filtrarPorCategoria(categoria)"
+      >
+        <img [src]="imagenesCategorias[categoria] || '/imagenes/categoria-placeholder.jpg'" [alt]="categoria" />
+        <span>{{ categoria }}</span>
+      </div>
+    </div>
+
+    <!-- Si se ha buscado algo y hay resultados, muestro los libros filtrados -->
+    <div class="contenedor-libros" *ngIf="librosFiltrados.length > 0">
+      <a class="libro" *ngFor="let libro of librosFiltrados" [routerLink]="['/libros', libro.id]">
+        <img [src]="'http://localhost:3000' + libro.imagen" alt="{{ libro.titulo }}" />
+        <h3>{{ libro.titulo }}</h3>
+        <p class="autor">{{ libro.autor }}</p>
+        <p class="precio">{{ libro.precio }} €</p>
+      </a>
+    </div>
+  </div>
+
+
+  <!-- Si no hay libros, muestro un mensaje justo debajo de las burbujas o dentro de las categorias -->
+  <p *ngIf="librosFiltrados.length === 0 && terminoBusqueda.trim() !== ''" class="mensaje-sin-resultados">
+    No se han encontrado libros con ese criterio...
+  </p>
+
+  <!-- Si ya hay categoría seleccionada, muestro los libros correspondientes -->
+  <div *ngIf="categoriaSeleccionada">
+    <div class="contenedor-libros">
+      <a class="libro" *ngFor="let libro of librosFiltrados" [routerLink]="['/libros', libro.id]">
+        <img [src]="'http://localhost:3000' + libro.imagen" alt="{{ libro.titulo }}" />
+        <h3>{{ libro.titulo }}</h3>
+        <p class="autor">{{ libro.autor }}</p>
+        <p class="precio">{{ libro.precio }} €</p>
+      </a>
+    </div>
+  </div>
+</section>

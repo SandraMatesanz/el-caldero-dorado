@@ -1,0 +1,31 @@
+<section class="detalle-libro" *ngIf="libro">
+  <div class="contenedor-libro">
+    <img
+      [src]="'http://localhost:3000' + libro.imagen"
+      [alt]="libro.titulo"
+      class="imagen-libro-detalle">
+
+    <div class="info-libro">
+      <h2 class="titulo-libro-detalle">{{ libro.titulo }}</h2>
+      <p class="autor-libro-detalle"><strong>Autor/a:</strong> {{ libro.autor }}</p>
+      <p class="categoria-libro-detalle"><strong>Categoría:</strong> {{ libro.categoria }}</p>
+      <p class="precio-libro-detalle"><strong>Precio:</strong> {{ libro.precio }} €</p>
+      <p class="sinopsis-libro-detalle"><strong>Sinopsis:</strong><br>{{ libro.sinopsis }}</p>
+
+      <!-- Contenedor de botones + mensaje alineados en una fila -->
+      <div class="zona-botones-carrito">
+        <div class="botones-accion">
+          <a routerLink="/inicio" class="boton-generico">← Volver a Inicio</a>
+          <a routerLink="/catalogo" class="boton-generico">
+            <img src="/imagenes/icono-catalogo5.jpg" alt="Icono catálogo" class="icono-catalogo">Ver Catálogo</a>
+          <button (click)="anadirAlCarrito()" class="boton-generico">🛒 Añadir al carrito</button>
+        </div>
+
+        <!-- Mensaje temporal cuando se añade un libro -->
+        <div *ngIf="mensajeCarrito" class="mensaje-carrito">
+          {{ mensajeCarrito }}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

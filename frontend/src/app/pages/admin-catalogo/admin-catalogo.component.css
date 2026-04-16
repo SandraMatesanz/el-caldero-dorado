@@ -1,0 +1,375 @@
+/* Fondo general claro para toda la sección */
+.catalogo {
+  padding: 30px;
+  background-color: #faf4e8;
+  font-family: 'LXGW WenKai Mono TC', serif;
+  box-sizing: border-box;
+}
+
+/* Cabecera con buscador, título y botón alineados mejor */
+.encabezado-catalogo {
+  display: flex;
+  align-items: center; /* Alineo verticalmente todo al centro */
+  justify-content: space-between;
+  flex-wrap: wrap;
+  position: relative;
+  margin-bottom: 50px;
+  gap: 20px;
+}
+
+.columna-izquierda {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Estilo visual centrado para el título */
+.titulo-catalogo {
+  text-align: center;
+  font-family: 'Playwrite RO', cursive;
+  font-size: 2.4rem;
+  color: #052049;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.2);
+  margin: 0 auto;
+  flex: 1 1 100%; /* Ocupa toda la fila para que quede centrado */
+  margin-top: -10px; /* Subo un poco el título */
+}
+
+.nombre-categoria {
+  font-family: 'Delius', cursive;
+  font-size: 1.6rem;
+  color: #052049;
+  margin-left: 12px;
+}
+
+/* Buscador estilizado */
+.buscador-magico {
+  padding: 12px 30px;
+  font-size: 1.05rem;
+  min-width: 280px;
+  max-width: 350px;
+  border-radius: 30px;
+  border: 2px solid #b1844a;
+  font-family: 'LXGW WenKai Mono TC', serif;
+  background-color: #fdfaf3;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.buscador-magico:focus {
+  border-color: #052049;
+  box-shadow: 0 0 6px rgba(5, 32, 73, 0.3);
+}
+
+.mensaje-sin-resultados {
+  text-align: center;
+  margin-top: 30px;
+  color: #5e4638;
+  font-family: 'LXGW WenKai Mono TC', serif;
+}
+
+/* Botón volver (categorías o catálogo) */
+.boton-volver {
+  padding: 10px 20px;
+  background-color: #052049;
+  color: #fdfaf3;
+  font-family: 'Delius', cursive;
+  border: none;
+  border-radius: 25px;
+  font-size: 1.05rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.boton-volver:hover {
+  background-color: #36486b;
+  transform: scale(1.05);
+}
+
+/* Botón de añadir libro */
+.boton-nuevo-libro {
+  position: absolute;
+  right: 0;
+  top: 0;
+  padding: 10px 25px;
+  background-color: #fcbf49;
+  border: none;
+  border-radius: 25px;
+  font-family: 'Delius', cursive;
+  font-size: 1.1rem;
+  color: #052049;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.boton-nuevo-libro:hover {
+  background-color: #dca62e;
+  transform: scale(1.05);
+}
+
+/* Burbujas de categoría mágicas */
+.categorias {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 35px;
+  margin-bottom: 40px;
+}
+
+/* Estilo visual para cada burbuja */
+.burbuja-categoria {
+  position: relative;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid #fcbf49;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  padding: 0;
+}
+
+.burbuja-categoria:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+}
+
+.burbuja-categoria img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Título dentro de la burbuja */
+.burbuja-categoria span {
+  position: relative;
+  z-index: 2;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 1.05rem;
+  font-family: 'Delius', cursive;
+  padding: 6px 10px;
+  text-align: center;
+  width: 90%;
+  border-radius: 10px;
+  margin-bottom: 14px;
+  overflow-wrap: break-word;
+  line-height: 1.2;
+  white-space: normal;
+}
+
+
+.burbuja-categoria.activa {
+  border: 3px solid #052049;
+}
+
+/* Listado de libros */
+.contenedor-libros {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 50px;
+  min-height: 150px;
+}
+
+/* Tarjeta de libro */
+.libro {
+  width: 180px;
+  border-radius: 12px;
+  background-color: #ffffff;
+  border: 2px solid #fcbf49;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.libro:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.libro img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 0 0 8px 8px;
+}
+
+.libro h3 {
+  font-family: 'Delius', cursive;
+  font-size: 1.1rem;
+  margin: 8px 0 4px;
+  color: #5e4638;
+}
+
+.libro .autor {
+  font-size: 0.95rem;
+  font-family: 'LXGW WenKai Mono TC', serif;
+  color: #2b2b2b;
+  margin-bottom: 4px;
+}
+
+.libro .precio {
+  font-weight: bold;
+  color: #b1844a;
+  margin-bottom: 10px;
+}
+
+/* Botones de acción dentro de cada libro */
+.acciones-admin {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.boton-editar,
+.boton-eliminar {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 15px;
+  font-size: 0.9rem;
+  font-family: 'Delius', cursive;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.boton-editar {
+  background-color: #8d6e63;
+  color: #fdfaf3;
+}
+
+.boton-editar:hover {
+  background-color: #5e4638;
+}
+
+.boton-eliminar {
+  background-color: #b22222;
+  color: #fff;
+}
+
+.boton-eliminar:hover {
+  background-color: #8b0000;
+}
+
+/* Formulario para crear o editar libro */
+.formulario-libro {
+  margin: 40px auto;
+  padding: 30px 40px;
+  max-width: 600px;
+  background-color: #fdfaf3;
+  border: 3px solid #fcbf49;
+  border-radius: 20px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+  font-family: 'LXGW WenKai Mono TC', serif;
+}
+
+.titulo-formulario {
+  text-align: center;
+  font-family: 'Playwrite RO', cursive;
+  font-size: 1.8rem;
+  color: #052049;
+  margin-bottom: 25px;
+}
+
+.campo-formulario {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.campo-formulario label {
+  font-weight: bold;
+  margin-bottom: 6px;
+  font-family: 'Delius', cursive;
+  color: #5e4638;
+}
+
+.campo-formulario input,
+.campo-formulario textarea {
+  padding: 10px 15px;
+  border-radius: 12px;
+  border: 2px solid #b1844a;
+  font-size: 1rem;
+  font-family: 'LXGW WenKai Mono TC', serif;
+  background-color: #fffdf5;
+  transition: all 0.3s ease;
+}
+
+.campo-formulario input:focus,
+.campo-formulario textarea:focus {
+  border-color: #052049;
+  box-shadow: 0 0 6px rgba(5, 32, 73, 0.3);
+}
+
+/* Estilo para el select de categorías (cuando no hay categoría seleccionada) */
+.campo-formulario select {
+  padding: 10px 15px;
+  border-radius: 12px;
+  border: 2px solid #b1844a;
+  font-size: 1rem;
+  background-color: #fffdf5;
+  font-family: 'LXGW WenKai Mono TC', serif;
+  outline: none;
+  transition: all 0.3s ease;
+  appearance: none;
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 16px;
+}
+
+.campo-formulario select:focus {
+  border-color: #052049;
+  box-shadow: 0 0 6px rgba(5, 32, 73, 0.3);
+}
+
+.botones-formulario {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.botones-formulario button {
+  padding: 10px 25px;
+  font-size: 1.05rem;
+  border: none;
+  border-radius: 25px;
+  font-family: 'Delius', cursive;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.botones-formulario button[type="submit"] {
+  background-color: #8d6e63;
+  color: #fdfaf3;
+}
+
+.botones-formulario button[type="submit"]:hover {
+  background-color: #5e4638;
+  transform: scale(1.05);
+}
+
+.botones-formulario button[type="button"] {
+  background-color: #d4c1a5;
+  color: #052049;
+}
+
+.botones-formulario button[type="button"]:hover {
+  background-color: #bfa88e;
+  transform: scale(1.05);
+}

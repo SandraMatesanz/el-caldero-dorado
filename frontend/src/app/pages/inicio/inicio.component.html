@@ -1,0 +1,63 @@
+<!-- Banner de bienvenida -->
+<div class="banner-bienvenida">
+  <div class="banner-contenido">
+    <p>Sumérgete en <strong>El Caldero Dorado</strong>, donde la magia de los libros cobra vida...</p>
+  </div>
+</div>
+
+<!-- Sección principal de inicio con layout en columnas -->
+<section class="inicio-contenido">
+  <!-- COLUMNA IZQUIERDA -->
+  <div class="columna-izquierda">
+    <!-- Bloque del caldero  -->
+    <div class="bloque-caldero">
+      <h3>Forma parte del Caldero Dorado</h3>
+      <p>Inicia sesión o regístrate para acceder a contenido exclusivo y eventos mágicos.</p>
+      <a routerLink="/login" class="boton-socio">Acceder / Registrarse</a>
+    </div>
+
+    <!-- Mapa -->
+    <div class="bloque-mapa">
+      <h3>Encuéntranos</h3>
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3032.428372377858!2d-3.713365!3d40.438984!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd4228d75a85e839%3A0x4a23baf7655c37f9!2sCanal!5e0!3m2!1ses!2ses!4v1715090000000!5m2!1ses!2ses"
+        width="200"
+        height="200"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+      <p>Calle Mágica nº7<br>Zona Canal, Madrid</p>
+    </div>
+  </div>
+
+  <!-- COLUMNA CENTRAL - Libros populares -->
+  <div class="columna-central">
+    <!-- Título de la sección de libros populares -->
+    <h2>Los libros más populares del momento...</h2>
+
+    <!-- Contenedor de las tarjetas de libro -->
+    <div class="contenedor-libros">
+      <!-- Recorro los libros populares -->
+      <a class="libro" *ngFor="let libro of librosPopulares" [routerLink]="['/libros', libro.id]">
+        <!-- Imagen del libro -->
+        <img [src]="'http://localhost:3000' + libro.imagen" [alt]="libro.titulo">
+        <!-- Título del libro -->
+        <p class="titulo-libro">{{ libro.titulo }}</p>
+        <!-- Autor del libro -->
+        <p class="autor-libro">{{ libro.autor }}</p>
+      </a>
+    </div>
+  </div>
+
+  <!-- COLUMNA DERECHA -->
+  <div class="columna-derecha">
+    <!-- Bloque de reserva -->
+    <div class="bloque-reserva">
+      <h3>¿Te gustaría reservar el salón encantado?</h3>
+      <p>Organiza eventos, clubs de lectura y mucho más en nuestro espacio mágico.</p>
+      <a routerLink="/reserva-salon" class="boton-reserva">Reservar ahora</a>
+    </div>
+  </div>
+</section>

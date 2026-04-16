@@ -1,0 +1,126 @@
+.detalle-libro {
+  padding: 40px 10%;
+  background-color: #f6f1eb;
+  font-family: 'LXGW WenKai Mono TC', serif;
+}
+
+.contenedor-libro {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+  align-items: flex-start;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.imagen-libro-detalle {
+  width: 280px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+.info-libro {
+  max-width: 600px;
+  width: 100%;
+  font-size: 1.2rem;
+  color: #2b2b2b;
+}
+
+.titulo-libro-detalle {
+  font-family: 'Fleur De Leah', cursive;
+  font-size: 2.5rem;
+  color: #052049;
+  margin-bottom: 20px;
+}
+
+.autor-libro-detalle,
+.categoria-libro-detalle,
+.precio-libro-detalle,
+.sinopsis-libro-detalle {
+  margin-bottom: 12px;
+}
+
+strong {
+  color: #b1844a;
+}
+
+/* Contenedor de los tres botones */
+.botones-accion {
+  display: flex;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.boton-generico {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #052049;
+  color: #f0e6d2;
+  font-size: 1rem;
+  padding: 6px 16px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  white-space: nowrap;
+}
+
+.boton-generico:hover {
+  background-color: #36486b;
+}
+
+.icono-catalogo {
+  width: 22px;
+  height: 22px;
+}
+
+/* Contenedor en fila: botones + mensaje */
+.zona-botones-carrito {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  gap: 30px;
+  margin-top: 30px;
+  flex-wrap: nowrap;
+}
+
+/* Mensaje bonito alineado a la derecha */
+.mensaje-carrito {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #fff6f0;
+  border: 2px dashed #e0a96d;
+  border-radius: 20px;
+  font-family: 'Delius', cursive;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #8d6e63;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  white-space: nowrap;
+}
+
+/* Animación decorativa opcional */
+@keyframes brilloMensaje {
+  from {
+    filter: brightness(1);
+  }
+  to {
+    filter: brightness(1.2);
+  }
+}
+
+/* Animación de aparición suave */
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,276 @@
+.fuente-akaya          { font-family: 'Akaya Telivigala', cursive; }
+.fuente-cookie         { font-family: 'Cookie', cursive; }
+.fuente-dancing        { font-family: 'Dancing Script', cursive; }
+.fuente-delius         { font-family: 'Delius', cursive; }
+.fuente-delius-swash   { font-family: 'Delius Swash Caps', cursive; }
+.fuente-ephesis        { font-family: 'Ephesis', cursive; }
+.fuente-fleur          { font-family: 'Fleur De Leah', cursive; }
+.fuente-wenkai         { font-family: 'LXGW WenKai Mono TC', serif; }
+.fuente-lavishly       { font-family: 'Lavishly Yours', cursive; }
+.fuente-league         { font-family: 'League Script', cursive; }
+.fuente-mynerve        { font-family: 'Mynerve', cursive; }
+.fuente-oldenburg      { font-family: 'Oldenburg', cursive; }
+.fuente-opensans       { font-family: 'Open Sans', sans-serif; }
+.fuente-playwrite      { font-family: 'Playwrite MX Guides', serif; }
+.fuente-rouge          { font-family: 'Rouge Script', cursive; }
+.fuente-sacramento     { font-family: 'Sacramento', cursive; }
+.fuente-tangerine      { font-family: 'Tangerine', cursive; }
+
+/* ----------- BANNER DE BIENVENIDA ----------- */
+.banner-bienvenida {
+  background-image: url('/imagenes/fondo_medieval_3.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  max-width: 100vw;
+  height: 90px;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Playwrite RO', cursive;
+  color: #faf4e8;
+  font-size: 1.2rem;
+  text-align: center;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+  border-bottom: 1px solid #d1c4a4;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.banner-contenido {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.inicio-contenido {
+  display: grid;
+  grid-template-columns: 18% 1fr 18%;
+  gap: 30px;
+  padding: 20px 40px 40px 40px;
+  background-color: #faf4e8;
+  align-items: start;
+  margin-top: 0;
+}
+
+/* ----------- COLUMNA IZQUIERDA ----------- */
+.columna-izquierda {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-top: 120px;
+}
+
+.bloque-caldero {
+  background-image: url('/imagenes/fondo-banners-inicio8.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #102342c9;
+  font-weight: bold;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+  font-family: 'LXGW WenKai Mono TC', serif;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  backdrop-filter: brightness(0.7);
+}
+
+.bloque-caldero h3 {
+  font-family: 'Akaya Telivigala', cursive;
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+}
+
+.boton-socio {
+  margin-top: 10px;
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #102342c9;
+  color: #f0e6d2;
+  border-radius: 20px;
+  font-family: 'Akaya Telivigala', cursive;
+  text-decoration: none;
+}
+
+.boton-socio:hover {
+  background-color: #36486b;
+  color: #b1844a;
+}
+
+.bloque-mapa {
+  text-align: center;
+  font-family: 'LXGW WenKai Mono TC', serif;
+  font-weight: bold;
+}
+
+.bloque-mapa iframe {
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.bloque-mapa h3 {
+  font-family: 'Akaya Telivigala', cursive;
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+  color: #5e4638;
+}
+
+.bloque-mapa p {
+  font-size: 0.9rem;
+  margin-top: 10px;
+  color: #5e4638;
+}
+
+/* ----------- COLUMNA CENTRAL (Libros) ----------- */
+.columna-central {
+  text-align: center;
+}
+
+
+.columna-central h2 {
+  font-size: 2.2rem;
+  font-family: 'Playwrite RO', cursive;
+  margin-top: 25px;
+  margin-bottom: 25px;
+  color: #05295f;
+}
+
+.contenedor-libros {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  justify-items: center;
+  gap: 25px;
+}
+
+.contenedor-libros a.libro {
+  display: block;
+  background-color: #fff;
+  border: 2px solid #fcbf49;
+  border-radius: 12px;
+  width: 120px;
+  padding: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  text-decoration: none !important;
+  color: #5e4638 !important;
+}
+
+
+.contenedor-libros a.libro *,
+.contenedor-libros a.libro:visited *,
+.contenedor-libros a.libro:hover *,
+.contenedor-libros a.libro:active *,
+.contenedor-libros a.libro:focus * {
+  text-decoration: none !important;
+}
+
+.contenedor-libros a.libro:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+  color: #b1844a !important;
+}
+
+.libro img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.titulo-libro {
+  font-family: 'Delius', cursive;
+  font-size: 1rem;
+  margin-top: 8px;
+  color: inherit;
+}
+
+
+.autor-libro {
+  font-family: 'LXGW WenKai Mono TC', serif;
+  font-size: 0.85rem;
+  color: inherit;
+}
+
+
+/* ----------- COLUMNA DERECHA ----------- */
+.columna-derecha {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  padding-top: 120px;
+  font-family: 'Akaya Telivigala', cursive;
+  padding-right: 20px;
+}
+
+.bloque-reserva {
+  background-image: url('/imagenes/fondo_formulario_1.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  color: #36486b;
+  font-weight: bold;
+  font-family: 'LXGW WenKai Mono TC', serif;
+  padding: 40px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  height: 578px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.bloque-reserva h3 {
+  font-family: 'Akaya Telivigala', cursive;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.boton-reserva {
+  margin-top: 10px;
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #102342c9;
+  color: #f0e6d2;
+  border-radius: 20px;
+  font-family: 'Akaya Telivigala', cursive;
+  text-decoration: none;
+}
+
+.boton-reserva:hover {
+  background-color: #36486b;
+  color: #b1844a;
+}
+
+@media screen and (max-width: 768px) {
+  .banner-contenido {
+    padding: 0 10px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .inicio-contenido {
+    display: flex;
+    flex-direction: column;
+    padding: 20px 10px;
+    gap: 20px;
+  }
+
+  .columna-izquierda,
+  .columna-central,
+  .columna-derecha {
+    width: 100%;
+    padding: 0;
+    margin: 0;
+  }
+
+  .contenedor-libros {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

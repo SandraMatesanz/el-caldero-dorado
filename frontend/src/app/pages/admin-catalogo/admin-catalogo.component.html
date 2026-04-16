@@ -1,0 +1,151 @@
+<section class="catalogo">
+
+  <!-- CABECERA: buscador, botón volver y título -->
+  <div class="encabezado-catalogo" *ngIf="!mostrarFormulario">
+    <!-- Columna izquierda con buscador y botón volver -->
+    <div class="columna-izquierda">
+      <!-- Buscador mágico -->
+      <input
+        type="text"
+        class="buscador-magico"
+        [(ngModel)]="terminoBusqueda"
+        (input)="buscarLibros()"
+        placeholder="🔍 Buscar por título o autor..."
+      />
+
+      <!-- Botón volver (solo si hay categoría seleccionada) -->
+      <button
+        *ngIf="categoriaSeleccionada"
+        (click)="limpiarCategoria()"
+        class="boton-volver"
+      >
+        &larr; Volver a categorías
+      </button>
+    </div>
+
+    <!-- Título principal del catálogo -->
+    <h2 class="titulo-catalogo">
+      Gestión del Catálogo
+      <span *ngIf="categoriaSeleccionada" class="nombre-categoria">| {{ categoriaSeleccionada }}</span>
+    </h2>
+
+    <!-- Botón para añadir nuevo libro -->
+    <button
+      *ngIf="esAdmin"
+      class="boton-nuevo-libro"
+      (click)="nuevoLibro()"
+    >
+      + Nuevo libro
+    </button>
+  </div>
+
+  <!-- VISTA CON burbujas y búsqueda -->
+  <div *ngIf="!mostrarFormulario && !categoriaSeleccionada">
+    <div class="categorias">
+      <div
+        *ngFor="let categoria of categorias"
+        class="burbuja-categoria"
+        [class.activa]="categoriaSeleccionada === categoria"
+        (click)="filtrarPorCategoria(categoria)"
+      >
+        <img [src]="imagenesCategorias[categoria] || '/imagenes/categoria-placeholder.jpg'" [alt]="categoria" />
+        <span>{{ categoria }}</span>
+      </div>
+    </div>
+
+    <!-- Libros por búsqueda -->
+    <div class="contenedor-libros" *ngIf="librosFiltrados.length > 0">
+      <div class="libro" *ngFor="let libro of librosFiltrados">
+        <img [src]="'http://localhost:3000' + libro.imagen" alt="{{ libro.titulo }}" />
+        <h3>{{ libro.titulo }}</h3>
+        <p class="autor">{{ libro.autor }}</p>
+        <p class="precio">{{ libro.precio }} €</p>
+        <div class="acciones-admin">
+          <button class="boton-editar" (click)="editarLibro(libro)">Editar</button>
+          <button class="boton-eliminar" (click)="eliminarLibro(libro.id)">Eliminar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Si no hay libros, muestro un mensaje justo debajo de las burbujas o dentro de las categorias -->
+  <p *ngIf="librosFiltrados.length === 0 && terminoBusqueda.trim() !== ''" class="mensaje-sin-resultados">
+    No se han encontrado libros con ese criterio...
+  </p>
+
+
+  <!-- VISTA CON categoría seleccionada -->
+  <div *ngIf="!mostrarFormulario && categoriaSeleccionada">
+    <div class="contenedor-libros">
+      <div class="libro" *ngFor="let libro of librosFiltrados">
+        <img [src]="'http://localhost:3000' + libro.imagen" alt="{{ libro.titulo }}" />
+        <h3>{{ libro.titulo }}</h3>
+        <p class="autor">{{ libro.autor }}</p>
+        <p class="precio">{{ libro.precio }} €</p>
+        <div class="acciones-admin">
+          <button class="boton-editar" (click)="editarLibro(libro)">Editar</button>
+          <button class="boton-eliminar" (click)="eliminarLibro(libro.id)">Eliminar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FORMULARIO de creación o edición -->
+  <div *ngIf="mostrarFormulario" class="formulario-libro">
+    <!-- Título dinámico -->
+    <h3 class="titulo-formulario">
+      {{ modoFormulario === 'crear' ? 'Añadir nuevo libro' : 'Editar libro' }}
+    </h3>
+
+    <!-- Botón volver desde formulario -->
+    <div style="text-align: center; margin-bottom: 20px;">
+      <button type="button" class="boton-volver" (click)="cancelarFormulario()">
+        &larr; {{ categoriaSeleccionada ? 'Volver a categorías' : 'Volver al catálogo' }}
+      </button>
+    </div>
+
+    <!-- Formulario -->
+    <form (ngSubmit)="guardarLibro()" #libroForm="ngForm">
+      <div class="campo-formulario" *ngIf="libroEditando">
+        <label>Título</label>
+        <input type="text" [(ngModel)]="libroEditando!.titulo" name="titulo" required />
+      </div>
+
+      <div class="campo-formulario">
+        <label>Autor</label>
+        <input type="text" [(ngModel)]="libroEditando!.autor" name="autor" required />
+      </div>
+
+      <!-- Solo muestro este campo si NO hay categoría seleccionada -->
+      <div class="campo-formulario" *ngIf="!categoriaSeleccionada">
+        <label>Categoría</label>
+        <select [(ngModel)]="libroEditando!.categoria" name="categoria" required>
+          <option value="" disabled selected>Selecciona una categoría</option>
+          <option *ngFor="let cat of categorias" [value]="cat">{{ cat }}</option>
+        </select>
+      </div>
+
+
+      <div class="campo-formulario">
+        <label>Precio (€)</label>
+        <input type="number" step="0.01" [(ngModel)]="libroEditando!.precio" name="precio" required />
+      </div>
+
+      <div class="campo-formulario">
+        <label>URL de la imagen</label>
+        <input type="text" [(ngModel)]="libroEditando!.imagen" name="imagen" required />
+      </div>
+
+      <div class="campo-formulario">
+        <label>Sinopsis del libro</label>
+        <textarea [(ngModel)]="libroEditando!.sinopsis" name="sinopsis" required></textarea>
+      </div>
+
+      <!-- Botones -->
+      <div class="botones-formulario">
+        <button type="submit">Guardar</button>
+        <button type="button" (click)="cancelarFormulario()">Cancelar</button>
+      </div>
+    </form>
+  </div>
+</section>

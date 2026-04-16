@@ -1,0 +1,116 @@
+/* Sección de la página de contacto */
+.formulario-contacto {
+  background-color: #faf4e8;
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  padding: 30px 0 0;
+  margin-bottom: 40px;
+}
+
+/* Fondo decorado con la imagen del pergamino */
+.fondo-pergamino {
+  background-image: url('/imagenes/fondo_formulario_2.png');
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-position: top center;
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  padding: 130px 50px 60px;
+  box-sizing: border-box;
+  border-radius: 30px;
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 0;
+}
+
+/* Título */
+.titulo-contacto {
+  position: absolute;
+  top: 35px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: 'Playwrite RO', cursive;
+  font-size: 1.8rem;
+  color: #5a2a0f;
+  white-space: nowrap;
+}
+
+/* Etiquetas */
+label {
+  font-weight: bold;
+  font-size: 1rem;
+  color: #5a2a0f;
+  font-family: 'Delius', cursive;
+}
+
+/* Inputs y textarea */
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px 14px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  border: 1px solid #b1844a;
+  font-family: 'LXGW WenKai Mono TC', serif;
+  background-color: rgba(255, 255, 255, 0.95);
+  box-shadow: inset 0 1px 3px rgba(0,0,0,0.1);
+  box-sizing: border-box;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #5e4638;
+  box-shadow: 0 0 6px rgba(94, 70, 56, 0.4);
+}
+
+/* Botón encantado */
+button[type="submit"] {
+  background-color: #4a2e1e;
+  color: #fdfaf3;
+  font-family: 'Delius Swash Caps', cursive;
+  padding: 10px 24px;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+}
+
+button[type="submit"]:hover {
+  background-color: #7d5135;
+  transform: scale(1.05);
+}
+
+/* Mensaje de estado (éxito o error) */
+.mensaje-estado {
+  margin-top: 20px;
+  padding: 12px 20px;
+  font-size: 1rem;
+  font-weight: bold;
+  font-family: 'Delius', cursive;
+  text-align: center;
+  border-radius: 16px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+  width: calc(100% - 45px);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Estilo para mensaje de éxito */
+.mensaje-estado.exito {
+  background-color: #e7f8e9;
+  color: #276746;
+  border: 1px solid #9cd1b2;
+}
+
+/* Estilo para mensaje de error */
+.mensaje-estado.error {
+  background-color: #fde4e4;
+  color: #a33333;
+  border: 1px solid #f5b7b7;
+}

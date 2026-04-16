@@ -1,0 +1,64 @@
+<!-- Sección de contacto con fondo decorativo mágico -->
+<section class="formulario-contacto">
+
+  <!-- Fondo con ilustración mágica (pergamino decorado) -->
+  <div class="fondo-pergamino">
+    <h2 class="titulo-contacto">Formulario de Contacto</h2>
+
+    <!-- Formulario en sí -->
+    <form (ngSubmit)="enviarFormulario()">
+
+      <!-- Campo para el nombre del usuario -->
+      <label for="nombre">Nombre:</label>
+      <input
+        type="text"
+        id="nombre"
+        name="nombre"
+        [(ngModel)]="contacto.nombre"
+        required
+        placeholder="Tu nombre mágico..."
+      />
+
+      <!-- Campo para el correo electrónico -->
+      <label for="email">Email:</label>
+      <input
+        type="email"
+        id="email"
+        name="email"
+        [(ngModel)]="contacto.email"
+        required
+        placeholder="tú@correo.com"
+      />
+
+      <!-- Campo de selección para el tipo de mensaje -->
+      <label for="tipo">Tipo de mensaje:</label>
+      <select id="tipo" name="tipo" [(ngModel)]="contacto.tipo" required>
+        <option value="" disabled>Selecciona una opción...</option>
+        <option value="consulta">Consulta</option>
+        <option value="sugerencia">Sugerencia</option>
+        <option value="problema">Problema con un envío</option>
+        <option value="colaboracion">Propuesta de colaboración</option>
+        <option value="otros">Otros</option>
+      </select>
+
+      <!-- Campo de texto para el mensaje -->
+      <label for="mensaje">Mensaje:</label>
+      <textarea
+        id="mensaje"
+        name="mensaje"
+        [(ngModel)]="contacto.mensaje"
+        required
+        rows="5"
+        placeholder="Escribe aquí tu mensaje encantado..."
+      ></textarea>
+
+      <!-- Botón para enviar el formulario -->
+      <button type="submit">Enviar mensaje</button>
+
+      <!-- Mensaje de confirmación o error debajo del botón -->
+      <p *ngIf="mensajeEstado" class="mensaje-estado {{ mensajeTipo }}">
+        {{ mensajeEstado }}
+      </p>
+    </form>
+  </div>
+</section>

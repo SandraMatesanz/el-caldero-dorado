@@ -1,0 +1,84 @@
+<div class="contenedor-reserva">
+  <div class="formulario-container">
+    <h2 class="titulo-formulario">Reserva el Salón Encantado</h2>
+
+    <form (ngSubmit)="hacerReserva()" #reservaForm="ngForm">
+      <!-- Columna 1: Información personal + evento -->
+      <div class="form-col">
+        <!-- Nombre -->
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" [(ngModel)]="nombre" name="nombre" required />
+
+        <!-- Teléfono -->
+        <label for="telefono">Teléfono</label>
+        <input type="text" id="telefono" [(ngModel)]="telefono" name="telefono" required />
+
+        <!-- Email del usuario -->
+        <label for="email">Email</label>
+        <input type="email" id="email" [(ngModel)]="email" name="email" required />
+
+        <!-- Tipo de evento -->
+        <label for="tipo_evento">Tipo de evento</label>
+        <select id="tipo_evento" [(ngModel)]="tipoEvento" name="tipo_evento" required>
+          <option value="club_lectura">Club de lectura</option>
+          <option value="presentacion_libro">Presentación de libro</option>
+          <option value="taller_literario">Taller literario</option>
+          <option value="taller_manualidades">Taller de manualidades</option>
+          <option value="charla_tematica">Charla temática</option>
+          <option value="otros">Otros</option>
+        </select>
+
+        <!-- Comentario del evento -->
+        <label for="comentario">Comentario</label>
+        <textarea id="comentario" [(ngModel)]="comentario" name="comentario" required placeholder="Cuéntanos qué planeas hacer en este evento, querido hobbit."></textarea>
+      </div>
+
+      <!-- Columna 2: Datos de la reserva -->
+      <div class="form-col">
+        <!-- Fecha de reserva con calendario -->
+        <label for="fecha_reserva">Fecha de reserva</label>
+        <input type="text" id="fecha_reserva" [(ngModel)]="fechaReserva" name="fecha_reserva" bsDatepicker [bsConfig]="bsConfig" required />
+
+        <!-- Leyenda de colores del calendario -->
+        <div class="leyenda-colores">
+          <p><span class="color-circulo libre"></span> Día libre</p>
+          <p><span class="color-circulo pendiente"></span> Solicitud pendiente</p>
+          <p><span class="color-circulo parcial"></span> Una reserva confirmada</p>
+          <p><span class="color-circulo completo"></span> Día completo</p>
+        </div>
+
+        <!-- Turno -->
+        <label for="turno">Turno</label>
+        <select id="turno" [(ngModel)]="turno" name="turno" required (change)="actualizarHoras()">
+          <option value="mañana">Mañana</option>
+          <option value="tarde">Tarde</option>
+        </select>
+
+        <!-- Hora de inicio -->
+        <label for="hora_inicio">Hora de inicio</label>
+        <select id="hora_inicio" [(ngModel)]="horaInicio" name="hora_inicio" required>
+          <option *ngFor="let hora of horasDisponibles" [value]="hora">{{ hora }}</option>
+        </select>
+
+        <!-- Hora de fin -->
+        <label for="hora_fin">Hora de fin</label>
+        <select id="hora_fin" [(ngModel)]="horaFin" name="hora_fin" required>
+          <option *ngFor="let hora of horasDisponibles" [value]="hora">{{ hora }}</option>
+        </select>
+
+        <!-- Mensaje de error si las horas no son válidas -->
+        <div *ngIf="mensajeHoras" class="mensaje-horas">
+          <p>{{ mensajeHoras }}</p>
+        </div>
+      </div>
+
+      <!-- Botón para enviar -->
+      <button type="submit" [disabled]="!reservaForm.form.valid">Hacer reserva</button>
+
+      <!-- Mensaje de éxito o error de reserva -->
+      <div *ngIf="mensaje" [ngClass]="mensajeTipo === 'exito' ? 'mensaje-exito' : 'mensaje-error'">
+        <p>{{ mensaje }}</p>
+      </div>
+    </form>
+  </div>
+</div>

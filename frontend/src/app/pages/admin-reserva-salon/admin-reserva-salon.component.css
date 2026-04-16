@@ -1,0 +1,114 @@
+/* Estilos principales para la vista de reservas del administrador */
+.admin-reservas-container {
+  padding: 2rem;
+  background-color: #faf4e8;
+  border-radius: 10px;
+  box-shadow: 0 0 12px rgba(100, 80, 50, 0.2);
+  font-family: 'Delius', cursive;
+}
+
+.titulo-admin {
+  text-align: center;
+  font-size: 2.2rem;
+  color: #4e342e;
+  margin-bottom: 1.5rem;
+  font-family: 'Delius Swash Caps', cursive;
+}
+
+.tabla-reservas {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  font-size: 0.95rem;
+  background-color: #fffef9;
+  border: 1px solid #ccc;
+}
+
+.tabla-reservas th {
+  background-color: #e6ccb2;
+  color: #4e342e;
+  padding: 0.8rem;
+  border: 1px solid #d7b49e;
+  font-weight: bold;
+  text-align: left;
+}
+
+.tabla-reservas td {
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  vertical-align: top;
+  color: #3e2723;
+}
+
+.tabla-reservas tr:nth-child(even) {
+  background-color: #f8f3eb;
+}
+
+.mensaje-vacio {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #6d4c41;
+  font-style: italic;
+  margin-top: 2rem;
+}
+
+button {
+  padding: 0.35rem 0.65rem;
+  font-size: 0.85rem;
+  margin-right: 0.4rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  font-family: inherit;
+  transition: background-color 0.3s ease;
+}
+
+button.confirmar {
+  background-color: #a5d6a7;
+  color: #1b5e20;
+}
+
+button.confirmar:hover {
+  background-color: #81c784;
+}
+
+button.cancelar {
+  background-color: #ef9a9a;
+  color: #b71c1c;
+}
+
+button.cancelar:hover {
+  background-color: #e57373;
+}
+
+/* Limito ancho de la columna de comentarios para que salte de línea */
+.tabla-reservas td:nth-child(10),
+.tabla-reservas th:nth-child(10) {
+  max-width: 200px;
+  word-wrap: break-word;
+  white-space: normal;
+}
+
+/* Tipo de evento un poco más estrecho */
+.tabla-reservas td:nth-child(9),
+.tabla-reservas th:nth-child(9) {
+  max-width: 150px;
+  word-wrap: break-word;
+  white-space: normal;
+}
+
+/* Columnas pequeñas con espacio limitado */
+.tabla-reservas td:nth-child(1),
+.tabla-reservas th:nth-child(1),
+.tabla-reservas td:nth-child(4),
+.tabla-reservas th:nth-child(4),
+.tabla-reservas td:nth-child(7),
+.tabla-reservas th:nth-child(7),
+.tabla-reservas td:nth-child(8),
+.tabla-reservas th:nth-child(8) {
+  max-width: 80px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

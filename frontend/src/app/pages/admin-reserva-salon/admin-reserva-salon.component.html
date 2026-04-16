@@ -1,0 +1,55 @@
+<div class="admin-reservas-container">
+  <!-- Título principal de la sección -->
+  <h2 class="titulo-admin">Gestión de Reservas del Salón</h2>
+
+  <!-- Mensaje que se muestra si no hay ninguna reserva -->
+  <div *ngIf="sinReservas" class="mensaje-vacio">
+    <p>No hay reservas registradas por el momento... 🧙‍♀️</p>
+  </div>
+
+  <!-- Tabla que muestra todas las reservas si existen -->
+  <table *ngIf="reservas.length > 0" class="tabla-reservas">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Nombre</th>
+        <th>Email</th>
+        <th>Teléfono</th>
+        <th>Fecha</th>
+        <th>Turno</th>
+        <th>Hora Inicio</th>
+        <th>Hora Fin</th>
+        <th>Tipo de Evento</th>
+        <th>Comentario</th>
+        <th>Estado</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- Recorro cada reserva y la muestro en una fila de la tabla -->
+      <tr *ngFor="let reserva of reservas">
+        <td>{{ reserva.id_reserva }}</td>
+        <td>{{ reserva.nombre }}</td>
+        <td>{{ reserva.email }}</td>
+        <td>{{ reserva.telefono }}</td>
+        <td>{{ reserva.fecha_reserva | date: 'dd/MM/yyyy' }}</td>
+        <td>{{ reserva.turno }}</td>
+        <td>{{ formatearHora(reserva.hora_inicio) }}</td>
+        <td>{{ formatearHora(reserva.hora_fin) }}</td>
+        <td>{{ formatearTipoEvento(reserva.tipo_evento) }}</td>
+        <td>{{ reserva.comentario }}</td>
+        <td>{{ reserva.estado }}</td>
+        <td>
+          <!-- Botón para confirmar la reserva -->
+          <button class="confirmar" *ngIf="reserva.estado !== 'confirmada'" (click)="actualizarEstado(reserva.id_reserva, 'confirmada')">
+            Confirmar
+          </button>
+
+          <button class="cancelar" *ngIf="reserva.estado !== 'cancelada'" (click)="actualizarEstado(reserva.id_reserva, 'cancelada')">
+            Cancelar
+          </button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
